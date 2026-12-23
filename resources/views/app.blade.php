@@ -83,8 +83,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- Non-render-blocking Google Fonts (preload + onload trick) -->
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Manrope:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 
   <!-- Critical CSS only (needed for first paint) -->
   <link href="{{ asset('assets/vendor/bootstrap/css/bootstrap.min.css') }}" rel="stylesheet">
@@ -100,13 +100,13 @@
 
   <style>
     /* Prevent white flash — dark background shows immediately */
-    html, body { overflow-x: hidden !important; max-width: 100vw; background: #0a0a09; }
+    html, body { overflow-x: hidden !important; max-width: 100vw; background: #0a0612; }
 
     /* ── Static hero shown instantly before Vue loads ── */
     #static-hero {
       position: relative;
       min-height: 100vh;
-      background: #0a0a09;
+      background: #0a0612;
       display: flex;
       align-items: center;
       justify-content: center;
