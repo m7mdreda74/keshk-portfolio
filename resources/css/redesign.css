@@ -210,3 +210,6 @@ main{counter-reset:sec}
   .php-email-form{padding:24px!important}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* logo: same shape, recolored only (purple -> burnt orange) */
+.header .logo img{filter:hue-rotate(118deg) saturate(.82) brightness(.92)}
