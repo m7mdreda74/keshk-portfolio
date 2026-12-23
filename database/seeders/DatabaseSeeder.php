@@ -33,7 +33,7 @@ class DatabaseSeeder extends Seeder
             'profile'       => 'Full-Stack Developer',
             'email'         => 'm7mdreda74@gmail.com',
             'phone'         => '+201099670724',
-            'bio'           => "Full-Stack Developer experienced in building web applications with Vue.js on the frontend and Laravel on the backend. Delivered SaaS, ERP, e-commerce, real-estate, and content platforms, connecting responsive interfaces to secure REST APIs and relational databases. Comfortable with multi-tenant architecture, role-based access control, real-time features, testing, and production workflows.",
+            'bio'           => "Full-Stack Developer experienced in building web applications with Vue.js on the frontend and Laravel on the backend. Delivered SaaS, ERP, e-commerce, real-estate, education, and content platforms, connecting responsive interfaces to secure REST APIs and relational databases. Comfortable with multi-tenant architecture, role-based access control, real-time features, testing, and production workflows.",
             'profile_image' => 'assets/img/profile-img.png',
             'hero_image'    => 'assets/img/hero-img.png',
             'resume_link'   => 'https://drive.google.com/file/d/1tUSqTA0OpZpJMyQ2YsC132RfSmYnycxh/view?usp=sharing',
@@ -93,16 +93,16 @@ class DatabaseSeeder extends Seeder
         ]);
 
         // 4. Stats
-        Stat::create(['label' => 'Projects Delivered',   'count' => 14]);
+        Stat::create(['label' => 'Projects Delivered',   'count' => 15]);
         Stat::create(['label' => 'SaaS & ERP Platforms', 'count' => 5]);
         Stat::create(['label' => 'GitHub Repositories',  'count' => 25]);
-        Stat::create(['label' => 'Months of Experience', 'count' => 36]);
+        Stat::create(['label' => 'Months of Experience', 'count' => 24]);
 
-        // 5. Projects — All 14 projects from the updated CV
+        // 5. Projects — All 15 projects from the updated CV
         Project::create([
             'title'        => 'Melton Cloud Multi-Tenant SaaS Platform',
             'category'     => 'saas',
-            'description'  => 'Architected a multi-tenant cloud SaaS platform with automated merchant onboarding, dynamic subdomain routing, tiered subscriptions, feature quotas, and billing gateways. Built a centralized SuperAdmin platform for tenant verification and approvals, cross-domain one-time-token support impersonation, audit logging, and tenant database/storage isolation.',
+            'description'  => '(Aug 2026 – Nov 2026) Architected a multi-tenant cloud SaaS platform with automated merchant onboarding, dynamic subdomain routing, tiered subscriptions, feature quotas, and billing gateways. Built a centralized SuperAdmin platform for tenant verification and approvals, cross-domain one-time-token support impersonation, audit logging, and tenant database/storage isolation.',
             'image'        => 'assets/img/portfolio/restaurant.png',
             'details_link' => 'https://saas.meltoneg.com',
         ]);
@@ -110,7 +110,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Melton Supermarket & Retail ERP',
             'category'     => 'erp',
-            'description'  => 'Engineered a full-featured retail and supermarket ERP with a high-speed POS terminal, weighted-scale barcode checkout, hold/recall cart management, cashier shifts, cash reconciliation, and direct thermal printing. Implemented multi-branch inventory, double-entry general ledger, fixed-asset depreciation, cost centers, cheque and vault transfers, Shopify/Bosta webhooks, and automated end-of-day WhatsApp financial reports.',
+            'description'  => '(Aug 2026 – Nov 2026) Engineered a full-featured retail and supermarket ERP with a high-speed POS terminal, weighted-scale barcode checkout, hold/recall cart management, cashier shifts, cash reconciliation, and direct thermal printing. Implemented multi-branch inventory, double-entry general ledger, fixed-asset depreciation, cost centers, cheque and vault transfers, Shopify/Bosta webhooks, and automated end-of-day WhatsApp financial reports.',
             'image'        => 'assets/img/portfolio/servello.png',
             'details_link' => 'https://meltoneg.com',
         ]);
@@ -126,15 +126,15 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Aqar Online Real Estate Platform',
             'category'     => 'web',
-            'description'  => 'Built a bilingual property marketplace and role-based dashboards for buyers, owners, brokers, companies, and admins. Integrated Sanctum, Paymob, maps, signed media, inquiries, messaging, notifications, and responsive RTL interfaces.',
+            'description'  => '(May 2026 – Oct 2026) Built a bilingual property marketplace and role-based dashboards for buyers, owners, brokers, companies, and admins. Integrated Sanctum, Paymob, maps, signed media, inquiries, messaging, notifications, and responsive RTL interfaces.',
             'image'        => 'assets/img/portfolio/grand-travel.png',
             'details_link' => '#',
         ]);
 
         Project::create([
-            'title'        => 'Barka ERP & REST API',
+            'title'        => 'Barka Global ERP & REST API',
             'category'     => 'erp',
-            'description'  => 'Delivered sales, purchasing, inventory, treasury, expenses, settlements, cheque tracking, and financial reporting modules. Secured APIs with token authentication, granular RBAC, idempotency, audit logs, notifications, and QR invoices.',
+            'description'  => '(Jun 2026 – Dec 2026) Delivered sales, purchasing, inventory, treasury, expenses, settlements, cheque tracking, and financial reporting modules. Secured APIs with token authentication, granular RBAC, idempotency, audit logs, notifications, and QR invoices.',
             'image'        => 'assets/img/portfolio/servello.png',
             'details_link' => '#',
         ]);
@@ -158,7 +158,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Mashi Real Estate Platform',
             'category'     => 'api',
-            'description'  => 'Delivered web and Android property experiences with listings, search, bookings, favorites, and Arabic/English support. Built shared APIs with Sanctum, OTP, RBAC, FCM, maintenance requests, uploads, ratings, and caching.',
+            'description'  => '(May 2026 – Oct 2026) Delivered web and Android property experiences with listings, search, bookings, favorites, and Arabic/English support. Built shared APIs with Sanctum, OTP, RBAC, FCM, maintenance requests, uploads, ratings, and caching.',
             'image'        => 'assets/img/portfolio/grand-travel.png',
             'details_link' => '#',
         ]);
@@ -174,7 +174,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Serv5 Company Website',
             'category'     => 'web',
-            'description'  => 'Designed & developed scalable RESTful APIs (v1) with Laravel Sanctum authentication. Built a feature-rich admin panel via Filament PHP with a custom Page Builder for dynamic page creation, and engineered a dynamic services and pricing plan engine.',
+            'description'  => '(Mar 2026 – Present) Designed & developed scalable RESTful APIs (v1) with Laravel Sanctum authentication. Built a feature-rich admin panel via Filament PHP with a custom Page Builder for dynamic page creation, and engineered a dynamic services and pricing plan engine.',
             'image'        => 'assets/img/portfolio/serv5.png',
             'details_link' => 'https://serv5.com.eg/',
         ]);
@@ -211,6 +211,14 @@ class DatabaseSeeder extends Seeder
             'details_link' => 'https://github.com/m7mdreda74/E-CommerceMobileShopee',
         ]);
 
+        Project::create([
+            'title'        => 'Education Platform',
+            'category'     => 'web',
+            'description'  => '(Aug 2026 – Present) Building a full education platform with Laravel 12, Inertia.js and Vue 3: admin, teacher, student and parent panels with RBAC, teaching groups, academic plans, gradebook, assignments, assessments and announcements. Implemented live classes with Jitsi/JaaS and strict session entry windows, payments with receipt review, and scheduled reminders via GitHub Actions cron. Hardened security and performance with encrypted payment-gateway secrets, private file storage with signed downloads, Redis cache/sessions, SEO and responsive design across all screens.',
+            'image'        => 'assets/img/portfolio/blog.png',
+            'details_link' => '#',
+        ]);
+
         // 6. Resume Items
         // --- Education ---
         ResumeItem::create([
@@ -240,7 +248,7 @@ class DatabaseSeeder extends Seeder
             'type'         => 'experience',
             'title'        => 'Full-Stack Developer',
             'organization' => 'Serv5 — Mansoura, Egypt',
-            'duration'     => 'Mar 2025 – Present',
+            'duration'     => 'Mar 2026 – Present',
             'description'  => 'Develop and maintain Laravel applications, REST APIs, database workflows, and administrative dashboards for business and SaaS products. Implement authentication, RBAC, validation, caching, reporting, automated tests, and third-party integrations. Contribute to full-stack products using Vue.js, Inertia.js, Next.js, Filament, and GitHub Actions.',
         ]);
         ResumeItem::create([
