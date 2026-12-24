@@ -21,7 +21,30 @@ class PortfolioController extends Controller
             'skills'        => Skill::all(),
             'services'      => Service::all(),
             'stats'         => Stat::all(),
-            'projects'      => Project::all(),
+            'projects'      => Project::all()->sortBy(function ($project) {
+                $order = [
+                'Education Platform',
+                'Discover Islam',
+                'Barka ERP & REST API',
+                'Barka Global ERP & REST API',
+                'Saleszawy CMS',
+                'Melton Cloud Multi-Tenant SaaS Platform',
+                'Melton Supermarket & Retail ERP',
+                'Aqar Online Real Estate Platform',
+                'Mashi Real Estate Platform',
+                'The Vision Network MLM & Affiliate Platform',
+                'Primo Studio Streaming Platform',
+                'Elmenus SaaS Platform',
+                'Elwazer Tours Platform',
+                'Serv5 Company Website',
+                'Grand Travel — Luxury Travel Platform',
+                'Glovy — Parkinson\'s Aid Platform',
+                'Blog Platform',
+                'Mobile-Shopee E-Commerce',
+                ];
+                $index = array_search($project->title, $order, true);
+                return $index === false ? count($order) + $project->id : $index;
+            })->values(),
             'resume_items'  => ResumeItem::all(),
             'testimonials'  => Testimonial::all(),
         ]);

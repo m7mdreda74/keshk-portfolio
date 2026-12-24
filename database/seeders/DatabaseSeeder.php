@@ -33,10 +33,10 @@ class DatabaseSeeder extends Seeder
             'profile'       => 'Full-Stack Developer',
             'email'         => 'm7mdreda74@gmail.com',
             'phone'         => '+201099670724',
-            'bio'           => "Full-Stack Developer experienced in building web applications with Vue.js on the frontend and Laravel on the backend. Delivered SaaS, ERP, e-commerce, real-estate, education, and content platforms, connecting responsive interfaces to secure REST APIs and relational databases. Comfortable with multi-tenant architecture, role-based access control, real-time features, testing, and production workflows.",
-            'profile_image' => 'assets/img/profile-img.png',
+            'bio'           => "Full-Stack Developer experienced in building web applications with Vue.js on the frontend and Laravel 13 on the backend. Delivered SaaS, ERP, e-commerce, real-estate, education, dawah, sales-CRM, and content platforms, connecting responsive interfaces to secure REST APIs and relational databases. Comfortable with multi-tenant architecture, role-based access control, real-time features, testing, and production workflows.",
+            'profile_image' => 'assets/img/profile-suit.svg',
             'hero_image'    => 'assets/img/hero-img.png',
-            'resume_link'   => 'https://drive.google.com/file/d/1tUSqTA0OpZpJMyQ2YsC132RfSmYnycxh/view?usp=sharing',
+            'resume_link'   => 'https://drive.google.com/file/d/1cx9mcpk2_F80zQqhPfEO1uG1dJ9wIWdC/view?usp=sharing',
             'linkedin'      => 'https://www.linkedin.com/in/m0hamed-keshk',
             'github'        => 'https://github.com/m7mdreda74',
             'whatsapp'      => 'http://wa.me/201099670724',
@@ -47,7 +47,7 @@ class DatabaseSeeder extends Seeder
         ]);
 
         // 2. Skills — from updated CV
-        Skill::create(['name' => 'Laravel & PHP',            'percentage' => 95]);
+        Skill::create(['name' => 'Laravel 13 & PHP',            'percentage' => 95]);
         Skill::create(['name' => 'Vue.js 3 & Inertia.js',    'percentage' => 95]);
         Skill::create(['name' => 'RESTful APIs & Sanctum',   'percentage' => 95]);
         Skill::create(['name' => 'MySQL & Relational DB',    'percentage' => 90]);
@@ -93,12 +93,12 @@ class DatabaseSeeder extends Seeder
         ]);
 
         // 4. Stats
-        Stat::create(['label' => 'Projects Delivered',   'count' => 15]);
+        Stat::create(['label' => 'Projects Delivered',   'count' => 17]);
         Stat::create(['label' => 'SaaS & ERP Platforms', 'count' => 5]);
         Stat::create(['label' => 'GitHub Repositories',  'count' => 25]);
         Stat::create(['label' => 'Months of Experience', 'count' => 24]);
 
-        // 5. Projects — All 15 projects from the updated CV
+        // 5. Projects — All 17 projects from the updated CV
         Project::create([
             'title'        => 'Melton Cloud Multi-Tenant SaaS Platform',
             'category'     => 'saas',
@@ -217,6 +217,22 @@ class DatabaseSeeder extends Seeder
             'description'  => '(Aug 2026 – Present) Building a full education platform with Laravel 12, Inertia.js and Vue 3: admin, teacher, student and parent panels with RBAC, teaching groups, academic plans, gradebook, assignments, assessments and announcements. Implemented live classes with Jitsi/JaaS and strict session entry windows, payments with receipt review, and scheduled reminders via GitHub Actions cron. Hardened security and performance with encrypted payment-gateway secrets, private file storage with signed downloads, Redis cache/sessions, SEO and responsive design across all screens.',
             'image'        => 'assets/img/portfolio/blog.png',
             'details_link' => '#',
+        ]);
+
+        Project::create([
+            'title'        => 'Discover Islam',
+            'category'     => 'api',
+            'description'  => '(Oct 2026 – Dec 2026) Built the Laravel/MySQL backend and RESTful APIs for a multilingual (Arabic/English/French, i18n) non-profit dawah platform with Sharia-reviewed content and new-Muslim support services, integrated with a React/Next.js frontend. Implemented API authentication and dynamic role-based access control (RBAC) for five roles (user, preacher, volunteer, employee, super admin) using Laravel Sanctum and Spatie Permission, and improved database performance through MySQL indexing, eager loading, and N+1 query elimination.',
+            'image'        => 'assets/img/portfolio/discover-islam.svg',
+            'details_link' => 'https://www.discoverislamway.com/en',
+        ]);
+
+        Project::create([
+            'title'        => 'Saleszawy CMS',
+            'category'     => 'saas',
+            'description'  => '(Jun 2026 – Dec 2026) Built a Laravel/Filament CMS and admin dashboard for the Saleszawy sales-CRM website, managing pages, features, pricing plans, FAQs, blog, documentation, and contact requests with full CRUD operations and Filament Shield role-based permissions, serving content to a Next.js frontend. Optimized content delivery performance with caching and database indexing. SaaS: https://saas.saleszawy.com/login',
+            'image'        => 'assets/img/portfolio/saleszawy.svg',
+            'details_link' => 'https://saleszawy.com/',
         ]);
 
         // 6. Resume Items
