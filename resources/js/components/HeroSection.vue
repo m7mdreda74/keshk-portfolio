@@ -272,12 +272,12 @@ export default {
 .hero-btn--resume {
   background: linear-gradient(135deg, #e5c079, #8f6c2a);
   color: #fff;
-  box-shadow: 0 6px 24px rgba(14, 165, 233, 0.4);
+  box-shadow: 0 6px 24px rgba(229, 192, 121, 0.4);
 }
 
 .hero-btn--resume:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 32px rgba(14, 165, 233, 0.6);
+  box-shadow: 0 12px 32px rgba(229, 192, 121, 0.6);
   color: #fff;
 }
 
