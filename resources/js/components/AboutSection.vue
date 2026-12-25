@@ -9,7 +9,7 @@
               <div class="profile-img-wrapper">
                 <div class="profile-ring"></div>
                 <img
-                  :src="personalInfo.profile_image ? '/' + personalInfo.profile_image : '/assets/img/profile-img.png'"
+                  src="/assets/img/smelt-about.svg"
                   class="profile-img"
                   alt="Profile Photo"
                 >
@@ -99,7 +99,7 @@ export default {
 /* ── Mailto & Phone links ── */
 .about-email-link,
 .about-phone-link {
-  color: #c084fc;
+  color: #f4dfa8;
   text-decoration: none;
   border-bottom: 1px solid transparent;
   transition: color 0.25s ease, border-color 0.25s ease;
@@ -107,8 +107,8 @@ export default {
 
 .about-email-link:hover,
 .about-phone-link:hover {
-  color: #9063ff;
-  border-bottom-color: #9063ff;
+  color: #e5c079;
+  border-bottom-color: #e5c079;
 }
 
 /* ── Resume button ── */
@@ -120,15 +120,15 @@ export default {
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
-  background: linear-gradient(135deg, #9063ff, #c084fc);
+  background: linear-gradient(135deg, #e5c079, #f4dfa8);
   color: #fff;
-  box-shadow: 0 4px 15px rgba(144, 99, 255, 0.3);
+  box-shadow: 0 4px 15px rgba(229,192,121, 0.3);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .about-resume-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(144, 99, 255, 0.5);
+  box-shadow: 0 8px 24px rgba(229,192,121, 0.5);
   color: #fff;
 }
 
@@ -151,14 +151,14 @@ export default {
   object-position: center top;
   position: relative;
   z-index: 2;
-  border: 3px solid rgba(144, 99, 255, 0.4);
-  box-shadow: 0 0 24px rgba(144, 99, 255, 0.35);
+  border: 3px solid rgba(229,192,121, 0.4);
+  box-shadow: 0 0 24px rgba(229,192,121, 0.35);
   transition: box-shadow 0.4s ease, transform 0.4s ease;
 }
 
 .profile-img:hover {
   transform: scale(1.04);
-  box-shadow: 0 0 40px rgba(144, 99, 255, 0.6);
+  box-shadow: 0 0 40px rgba(229,192,121, 0.6);
 }
 
 /* Rotating gradient ring behind the image */
@@ -171,11 +171,11 @@ export default {
   /* conic-gradient that spins */
   background: conic-gradient(
     from 0deg,
-    #9063ff,
-    #c084fc,
-    #38bdf8,
-    #818cf8,
-    #9063ff
+    #e5c079,
+    #f4dfa8,
+    #e5c079,
+    #e5c079,
+    #e5c079
   );
 
   animation: spinRing 4s linear infinite;
@@ -195,11 +195,11 @@ export default {
   border-radius: 50%;
   background: conic-gradient(
     from 0deg,
-    #9063ff,
-    #c084fc,
-    #38bdf8,
-    #818cf8,
-    #9063ff
+    #e5c079,
+    #f4dfa8,
+    #e5c079,
+    #e5c079,
+    #e5c079
   );
   filter: blur(10px);
   opacity: 0.45;

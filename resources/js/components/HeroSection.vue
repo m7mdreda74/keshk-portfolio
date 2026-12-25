@@ -104,17 +104,11 @@ export default {
     },
   },
   setup(props) {
-    const STATIC_HERO = '/assets/img/hero-img.png';
+    const STATIC_HERO = '/assets/img/smelt-hero.svg';
 
     // LCP fix: base64 images from DB bypass the preloaded resource and slow LCP.
     // Only use a non-base64 URL; otherwise fall back to the preloaded static image.
-    const heroImageSrc = computed(() => {
-      const img = props.personalInfo?.hero_image;
-      if (img && !img.startsWith('data:') && img !== '') {
-        return img;
-      }
-      return STATIC_HERO;
-    });
+    const heroImageSrc = computed(() => '/assets/img/smelt-hero.svg');
 
     const nameChars = computed(() => {
       if (!props.personalInfo || !props.personalInfo.name) return [];
@@ -167,9 +161,9 @@ export default {
   gap: 8px;
   padding: 6px 18px;
   border-radius: 999px;
-  border: 1px solid rgba(144, 99, 255, 0.35);
-  background: rgba(144, 99, 255, 0.08);
-  color: #c084fc;
+  border: 1px solid rgba(229,192,121, 0.35);
+  background: rgba(229,192,121, 0.08);
+  color: #f4dfa8;
   font-size: 13px;
   font-weight: 500;
   letter-spacing: 0.5px;
@@ -204,7 +198,7 @@ export default {
 
 /* Static gradient — no background-position animation */
 .hero-name__highlight {
-  color: #c084fc !important;
+  color: #f4dfa8 !important;
   display: inline-block;
 }
 
@@ -219,7 +213,7 @@ export default {
 .hero-typed-wrap {
   font-size: clamp(1.1rem, 2.5vw, 1.5rem);
   font-weight: 500;
-  color: #a4b3d6 !important;
+  color: #cbbfa5 !important;
   animation: fadeSlideUp 0.9s ease both 0.2s !important;
 }
 
@@ -228,7 +222,7 @@ export default {
 }
 
 .hero-typed {
-  color: #c084fc !important;
+  color: #f4dfa8 !important;
   font-weight: 600;
 }
 
@@ -264,19 +258,19 @@ export default {
 }
 
 .hero-btn--primary {
-  background: linear-gradient(135deg, #9063ff, #c084fc);
+  background: linear-gradient(135deg, #e5c079, #f4dfa8);
   color: #fff;
-  box-shadow: 0 6px 24px rgba(144, 99, 255, 0.45);
+  box-shadow: 0 6px 24px rgba(229,192,121, 0.45);
 }
 
 .hero-btn--primary:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 32px rgba(144, 99, 255, 0.65);
+  box-shadow: 0 12px 32px rgba(229,192,121, 0.65);
   color: #fff;
 }
 
 .hero-btn--resume {
-  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  background: linear-gradient(135deg, #e5c079, #8f6c2a);
   color: #fff;
   box-shadow: 0 6px 24px rgba(14, 165, 233, 0.4);
 }
@@ -288,15 +282,15 @@ export default {
 }
 
 .hero-btn--outline {
-  border: 1.5px solid rgba(144, 99, 255, 0.45);
-  color: #c084fc;
-  background: rgba(144, 99, 255, 0.06);
+  border: 1.5px solid rgba(229,192,121, 0.45);
+  color: #f4dfa8;
+  background: rgba(229,192,121, 0.06);
   backdrop-filter: blur(8px);
 }
 
 .hero-btn--outline:hover {
-  background: rgba(144, 99, 255, 0.15);
-  border-color: #9063ff;
+  background: rgba(229,192,121, 0.15);
+  border-color: #e5c079;
   transform: translateY(-3px);
   color: #fff;
 }
@@ -317,8 +311,8 @@ export default {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  border: 1px solid rgba(144, 99, 255, 0.35);
-  background: rgba(144, 99, 255, 0.08);
+  border: 1px solid rgba(229,192,121, 0.35);
+  background: rgba(229,192,121, 0.08);
   color: rgba(255, 255, 255, 0.75);
   font-size: 18px;
   text-decoration: none;
@@ -355,7 +349,7 @@ export default {
 .hero-scroll__mouse {
   width: 24px;
   height: 38px;
-  border: 2px solid rgba(144, 99, 255, 0.45);
+  border: 2px solid rgba(229,192,121, 0.45);
   border-radius: 12px;
   margin: 0 auto;
   display: flex;
@@ -366,7 +360,7 @@ export default {
 .hero-scroll__wheel {
   width: 4px;
   height: 8px;
-  background: #9063ff;
+  background: #e5c079;
   border-radius: 2px;
   animation: scrollWheel 1.8s ease-in-out infinite;
 }

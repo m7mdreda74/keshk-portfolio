@@ -1,6 +1,6 @@
 <template>
   <section id="portfolio" class="portfolio section">
-    <img :src="'/assets/img/prtf-bg.png'" alt="" class="portfolio-bg" data-aos="fade-in">
+    <img :src="'/assets/img/smelt-projects.svg'" alt="" class="portfolio-bg" data-aos="fade-in">
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
       <h2>Portfolio</h2>
@@ -195,7 +195,7 @@ export default {
   gap: 8px;
   padding: 6px 10px;
   background: rgba(18, 14, 28, 0.75);
-  border: 1px solid rgba(144, 99, 255, 0.22);
+  border: 1px solid rgba(229,192,121, 0.22);
   border-radius: 40px;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
   backdrop-filter: blur(14px);
@@ -208,7 +208,7 @@ export default {
   display: inline-flex !important;
   align-items: center !important;
   gap: 7px !important;
-  color: #cbd5e1 !important;
+  color: #cbbfa5 !important;
   background: transparent !important;
   border: 1px solid transparent !important;
   padding: 8px 18px !important;
@@ -223,16 +223,16 @@ export default {
 
 .portfolio-filters li:hover {
   color: #ffffff !important;
-  background: rgba(144, 99, 255, 0.16) !important;
-  border-color: rgba(144, 99, 255, 0.35) !important;
+  background: rgba(229,192,121, 0.16) !important;
+  border-color: rgba(229,192,121, 0.35) !important;
   transform: translateY(-2px) !important;
 }
 
 .portfolio-filters li.filter-active {
-  background: linear-gradient(135deg, #7c3aed 0%, #9063ff 100%) !important;
+  background: linear-gradient(135deg, #8f6c2a 0%, #e5c079 100%) !important;
   color: #ffffff !important;
-  border-color: rgba(192, 132, 252, 0.6) !important;
-  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.45) !important;
+  border-color: rgba(244,223,168, 0.6) !important;
+  box-shadow: 0 6px 20px rgba(143,108,42, 0.45) !important;
   transform: translateY(-2px) !important;
 }
 
@@ -282,8 +282,8 @@ export default {
 }
 
 .portfolio-card-badge.badge-saas {
-  background: rgba(124, 58, 237, 0.35);
-  border: 1px solid rgba(192, 132, 252, 0.55);
+  background: rgba(143,108,42, 0.35);
+  border: 1px solid rgba(244,223,168, 0.55);
   color: #e9d5ff;
 }
 
@@ -300,8 +300,8 @@ export default {
 }
 
 .portfolio-card-badge.badge-web {
-  background: rgba(56, 189, 248, 0.25);
-  border: 1px solid rgba(56, 189, 248, 0.55);
+  background: rgba(229,192,121, 0.25);
+  border: 1px solid rgba(229,192,121, 0.55);
   color: #bae6fd;
 }
 
@@ -310,14 +310,14 @@ export default {
   position: relative;
   background: rgba(18, 18, 18, 0.65);
   border-radius: 12px;
-  border: 1px solid rgba(144, 99, 255, 0.15);
+  border: 1px solid rgba(229,192,121, 0.15);
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
 }
 
 .portfolio-item:hover .portfolio-card-inner {
-  border-color: rgba(144, 99, 255, 0.45);
-  box-shadow: 0 12px 35px rgba(144, 99, 255, 0.25);
+  border-color: rgba(229,192,121, 0.45);
+  box-shadow: 0 12px 35px rgba(229,192,121, 0.25);
   border-bottom-left-radius: 0px;
   border-bottom-right-radius: 0px;
 }
@@ -383,8 +383,8 @@ export default {
 
 .portfolio-action-links a {
   color: rgba(255, 255, 255, 0.85);
-  background: rgba(144, 99, 255, 0.2);
-  border: 1px solid rgba(144, 99, 255, 0.3);
+  background: rgba(229,192,121, 0.2);
+  border: 1px solid rgba(229,192,121, 0.3);
   width: 40px;
   height: 40px;
   display: flex;
@@ -397,11 +397,11 @@ export default {
 }
 
 .portfolio-action-links a:hover {
-  background: var(--accent-color, #9063ff);
+  background: var(--accent-color, #e5c079);
   color: #ffffff;
-  border-color: var(--accent-color, #9063ff);
+  border-color: var(--accent-color, #e5c079);
   transform: scale(1.1);
-  box-shadow: 0 0 15px rgba(144, 99, 255, 0.6);
+  box-shadow: 0 0 15px rgba(229,192,121, 0.6);
 }
 
 /* Description Dropdown (Hidden initially, slides down on card hover) */
@@ -411,7 +411,7 @@ export default {
   left: -1px;
   right: -1px;
   background: #110e1b;
-  border: 1px solid rgba(144, 99, 255, 0.45);
+  border: 1px solid rgba(229,192,121, 0.45);
   border-top: none;
   border-bottom-left-radius: 12px;
   border-bottom-right-radius: 12px;
@@ -460,8 +460,8 @@ export default {
 }
 
 .desc-category.cat-saas {
-  color: #c084fc;
-  background: rgba(192, 132, 252, 0.15);
+  color: #f4dfa8;
+  background: rgba(244,223,168, 0.15);
 }
 
 .desc-category.cat-erp {
@@ -475,14 +475,14 @@ export default {
 }
 
 .desc-category.cat-web {
-  color: #38bdf8;
-  background: rgba(56, 189, 248, 0.15);
+  color: #e5c079;
+  background: rgba(229,192,121, 0.15);
 }
 
 .desc-text {
   font-size: 13px;
   line-height: 1.6;
-  color: #cbd5e1;
+  color: #cbbfa5;
   margin: 0;
   max-height: 140px;
   overflow-y: auto;
@@ -498,7 +498,7 @@ export default {
   background: rgba(255, 255, 255, 0.03);
 }
 .desc-text::-webkit-scrollbar-thumb {
-  background: rgba(144, 99, 255, 0.3);
+  background: rgba(229,192,121, 0.3);
   border-radius: 2px;
 }
 
@@ -516,13 +516,13 @@ export default {
   gap: 5px;
   font-size: 12px;
   font-weight: 700;
-  color: #38bdf8;
+  color: #e5c079;
   text-decoration: none;
   transition: all 0.2s ease;
 }
 
 .desc-btn:hover {
-  color: #0ea5e9;
+  color: #8f6c2a;
   transform: translateX(3px);
 }
 

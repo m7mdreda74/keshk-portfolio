@@ -1,6 +1,6 @@
 <template>
   <section id="contact" class="contact section">
-    <img :src="'/assets/img/cnt-bg.png'" alt="" class="contact-bg" data-aos="fade-in">
+    <img :src="'/assets/img/smelt-contact.svg'" alt="" class="contact-bg" data-aos="fade-in">
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
       <h2>Contact</h2>
@@ -137,7 +137,7 @@ export default {
 <style scoped>
 .contact-email-link,
 .contact-phone-link {
-  color: #c084fc;
+  color: #f4dfa8;
   text-decoration: none;
   border-bottom: 1px solid transparent;
   transition: color 0.25s ease, border-color 0.25s ease;
@@ -145,8 +145,8 @@ export default {
 
 .contact-email-link:hover,
 .contact-phone-link:hover {
-  color: #9063ff;
-  border-bottom-color: #9063ff;
+  color: #e5c079;
+  border-bottom-color: #e5c079;
 }
 
 /* ── Contact Section Background & Overlay ── */

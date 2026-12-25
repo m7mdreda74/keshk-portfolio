@@ -1,6 +1,6 @@
 <template>
   <section id="stats" class="stats section accent-background">
-    <img :src="'/assets/img/stats-bg.png'" alt="" data-aos="fade-in">
+    <img :src="'/assets/img/smelt-projects.svg'" alt="" data-aos="fade-in">
 
     <div class="container position-relative" data-aos="fade-up" data-aos-delay="100">
       <div class="row gy-4">

@@ -99,3 +99,7 @@ main,.footer{position:relative;z-index:2}
 .contact a,.about a{color:var(--gold-lt)!important}
 .portfolio-card-badge{background:rgba(5,5,5,.75)!important;color:var(--gold-lt)!important;border:1px solid var(--gold-line)}
 .hero-scroll__mouse{border-color:rgba(229,192,121,.6)!important}.hero-scroll__wheel{background:var(--gold)!important}
+/* final purge: scrollbar/focus/links gold everywhere */
+html{scrollbar-color:#8f6c2a #050505}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#050505}::-webkit-scrollbar-thumb{background:linear-gradient(#e5c079,#8f6c2a);border-radius:8px}
+:focus-visible{outline:2px solid #e5c079!important;outline-offset:2px}
+.btn-primary,.badge{background:linear-gradient(135deg,#f4dfa8,#8f6c2a)!important;border-color:#e5c079!important;color:#050505!important}

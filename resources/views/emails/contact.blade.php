@@ -7,12 +7,12 @@
   <style>
     body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 0; }
     .wrapper { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
-    .header { background: linear-gradient(135deg, #9063ff, #c084fc); padding: 30px; text-align: center; }
+    .header { background: linear-gradient(135deg, #e5c079, #f4dfa8); padding: 30px; text-align: center; }
     .header h1 { color: #fff; margin: 0; font-size: 22px; letter-spacing: 0.5px; }
     .body { padding: 30px; }
     .field { margin-bottom: 20px; }
-    .field label { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: #9063ff; font-weight: 700; margin-bottom: 6px; }
-    .field p { margin: 0; font-size: 15px; color: #333; line-height: 1.6; background: #f9f7ff; border-left: 3px solid #9063ff; padding: 10px 14px; border-radius: 4px; }
+    .field label { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: #e5c079; font-weight: 700; margin-bottom: 6px; }
+    .field p { margin: 0; font-size: 15px; color: #333; line-height: 1.6; background: #f9f7ff; border-left: 3px solid #e5c079; padding: 10px 14px; border-radius: 4px; }
     .footer { background: #f4f4f4; padding: 16px 30px; text-align: center; font-size: 12px; color: #999; }
   </style>
 </head>
@@ -36,7 +36,7 @@
       </div>
     </div>
     <div class="footer">
-      Sent from your portfolio contact form · <a href="mailto:{{ $senderEmail }}" style="color:#9063ff;">Reply to {{ $senderName }}</a>
+      Sent from your portfolio contact form · <a href="mailto:{{ $senderEmail }}" style="color:#e5c079;">Reply to {{ $senderName }}</a>
     </div>
   </div>
 </body>
