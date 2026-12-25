@@ -76,7 +76,7 @@ export default {
         ]);
 
         overviewStats.value = [
-          { label: 'Skills',       count: skills.data.length,       icon: 'bi-bar-chart-fill',         bg: 'rgba(108,99,255,0.2)',   glow: 'rgba(108,99,255,0.3)' },
+          { label: 'Skills',       count: skills.data.length,       icon: 'bi-bar-chart-fill',         bg: 'rgba(229,192,121,0.2)',   glow: 'rgba(229,192,121,0.3)' },
           { label: 'Services',     count: services.data.length,     icon: 'bi-gear-wide-connected',    bg: 'rgba(0,210,255,0.15)',   glow: 'rgba(0,210,255,0.2)'  },
           { label: 'Projects',     count: projects.data.length,     icon: 'bi-collection-fill',        bg: 'rgba(255,165,2,0.15)',   glow: 'rgba(255,165,2,0.2)'  },
           { label: 'Resume Items', count: resume.data.length,       icon: 'bi-file-earmark-text-fill', bg: 'rgba(46,213,115,0.15)', glow: 'rgba(46,213,115,0.2)' },
@@ -102,7 +102,7 @@ export default {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: linear-gradient(135deg, rgba(108,99,255,0.2) 0%, rgba(108,99,255,0.05) 100%);
+  background: linear-gradient(135deg, rgba(229,192,121,0.2) 0%, rgba(229,192,121,0.05) 100%);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 2rem;
