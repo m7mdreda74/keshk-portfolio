@@ -7,7 +7,7 @@
 
     <div class="login-card">
       <!-- Logo / Icon -->
-      <img class="login-logo" src="/assets/img/smelt-logo.svg" alt="Keshk">
+      <img class="login-logo" :src="'/assets/img/smelt-logo.svg'" alt="Keshk">
 
       <h1 class="login-title">Admin Dashboard</h1>
       <p class="login-sub">Keshk Portfolio Control Panel</p>

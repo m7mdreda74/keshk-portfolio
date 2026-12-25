@@ -2,7 +2,7 @@
   <aside class="admin-sidebar" :class="{ collapsed: isCollapsed }">
     <!-- Brand -->
     <div class="sidebar-brand">
-      <img class="brand-logo" src="/assets/img/smelt-logo.svg" alt="Keshk">
+      <img class="brand-logo" :src="'/assets/img/smelt-logo.svg'" alt="Keshk">
       <div class="brand-text" v-show="!isCollapsed">
         <span class="brand-name">Keshk</span>
         <span class="brand-sub">Admin Panel</span>

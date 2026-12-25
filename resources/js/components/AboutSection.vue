@@ -9,7 +9,7 @@
               <div class="profile-img-wrapper">
                 <div class="profile-ring"></div>
                 <img
-                  src="/assets/img/smelt-about.svg"
+                  :src="'/assets/img/smelt-about.svg'"
                   class="profile-img"
                   alt="Profile Photo"
                 >
