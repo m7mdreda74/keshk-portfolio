@@ -103,3 +103,5 @@ main,.footer{position:relative;z-index:2}
 html{scrollbar-color:#8f6c2a #050505}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#050505}::-webkit-scrollbar-thumb{background:linear-gradient(#e5c079,#8f6c2a);border-radius:8px}
 :focus-visible{outline:2px solid #e5c079!important;outline-offset:2px}
 .btn-primary,.badge{background:linear-gradient(135deg,#f4dfa8,#8f6c2a)!important;border-color:#e5c079!important;color:#050505!important}
+
+/* purge verified */
