@@ -91,3 +91,11 @@ main,.footer{position:relative;z-index:2}
 ::selection{background:var(--gold);color:#050505}
 @media(max-width:768px){.smelt-hero-extra{gap:18px}#smelt-keshk{height:120px}.portfolio-card-inner{transform:none}.header .logo img{height:42px}}
 @media(prefers-reduced-motion:reduce){#smelt-splash{display:none}.smelt-photo,.smelt-marquee div,.header .logo img{animation:none!important}*{transition-duration:.01ms!important}}
+/* purple purge */
+.hero-name__highlight .char-reveal,.hero-typed,.typed{color:transparent!important;background:linear-gradient(100deg,var(--gold-dp),var(--gold-lt),var(--gold));-webkit-background-clip:text;background-clip:text}
+.hero-social-icon i,.social-links .social-icon i{color:var(--gold-lt)!important;font-size:22px}
+.hero-social-icon:hover i,.social-links .social-icon:hover i{color:#fff!important}
+.section-title{text-align:center}.section-title h2{display:inline-block}
+.contact a,.about a{color:var(--gold-lt)!important}
+.portfolio-card-badge{background:rgba(5,5,5,.75)!important;color:var(--gold-lt)!important;border:1px solid var(--gold-line)}
+.hero-scroll__mouse{border-color:rgba(229,192,121,.6)!important}.hero-scroll__wheel{background:var(--gold)!important}
