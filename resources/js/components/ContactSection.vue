@@ -7,7 +7,7 @@
     </div><!-- End Section Title -->
 
     <figure class="smelt-photo smelt-section-photo smelt-contact-photo" data-aos="fade-up">
-      <img src="/assets/img/smelt-contact.svg" alt="Mohamed Reda Keshk" loading="lazy">
+      <img :src="'/assets/img/smelt-contact.svg'" alt="Mohamed Reda Keshk" loading="lazy">
     </figure>
 
     <div class="container" data-aos="fade-up" data-aos-delay="100">
