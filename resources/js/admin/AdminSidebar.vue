@@ -2,9 +2,7 @@
   <aside class="admin-sidebar" :class="{ collapsed: isCollapsed }">
     <!-- Brand -->
     <div class="sidebar-brand">
-      <div class="brand-icon">
-        <i class="bi bi-lightning-charge-fill"></i>
-      </div>
+      <img class="brand-logo" src="/assets/img/smelt-logo.svg" alt="Keshk">
       <div class="brand-text" v-show="!isCollapsed">
         <span class="brand-name">Keshk</span>
         <span class="brand-sub">Admin Panel</span>
@@ -141,7 +139,7 @@ export default {
   transition: all 0.2s;
   z-index: 10;
 }
-.collapse-btn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+.collapse-btn:hover { background: var(--accent); color: #050505; border-color: var(--accent); }
 
 /* Nav */
 .sidebar-nav {
@@ -200,7 +198,7 @@ export default {
 .nav-item.active {
   background: var(--accent-glow);
   color: var(--accent-light);
-  border: 1px solid rgba(108,99,255,0.2);
+  border: 1px solid rgba(229,192,121,0.35);
 }
 
 .nav-item.active i { color: var(--accent); }
@@ -239,4 +237,6 @@ export default {
     transform: translateX(0);
   }
 }
+.brand-logo{width:44px;height:44px;object-fit:contain;flex-shrink:0;filter:drop-shadow(0 0 10px rgba(229,192,121,.5))}
+.admin-sidebar.collapsed .brand-logo{margin:0 auto}
 </style>

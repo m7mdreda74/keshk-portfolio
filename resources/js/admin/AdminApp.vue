@@ -169,19 +169,19 @@ export default {
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg-dark:       #0d0f1a;
-  --bg-card:       #13162a;
-  --bg-card-hover: #181c30;
-  --bg-input:      #1a1e33;
-  --accent:        #6c63ff;
-  --accent-light:  #8b84ff;
-  --accent-glow:   rgba(108,99,255,0.25);
+  --bg-dark:       #050505;
+  --bg-card:       #0a0a0a;
+  --bg-card-hover: #14110a;
+  --bg-input:      #0d0b07;
+  --accent:        #e5c079;
+  --accent-light:  #f4dfa8;
+  --accent-glow:   rgba(229,192,121,0.25);
   --danger:        #ff4757;
   --success:       #2ed573;
   --warning:       #ffa502;
-  --text-primary:  #e8eaf6;
-  --text-muted:    #8892b0;
-  --border:        rgba(108,99,255,0.15);
+  --text-primary:  #f2eadb;
+  --text-muted:    #9a8f7c;
+  --border:        rgba(229,192,121,0.18);
   --sidebar-w:     260px;
   --radius:        12px;
   --radius-sm:     8px;
@@ -222,7 +222,7 @@ export default {
   align-items: center;
   justify-content: space-between;
   padding: 1rem 1.75rem;
-  background: rgba(13,15,26,0.9);
+  background: rgba(5,5,5,0.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
@@ -296,7 +296,7 @@ export default {
 }
 .admin-table td {
   padding: 0.85rem 1rem;
-  border-bottom: 1px solid rgba(108,99,255,0.07);
+  border-bottom: 1px solid rgba(229,192,121,0.08);
   font-size: 0.9rem;
   color: var(--text-primary);
   vertical-align: middle;
@@ -319,8 +319,9 @@ export default {
   transition: all 0.2s ease;
 }
 .btn-primary {
-  background: var(--accent);
-  color: #fff;
+  background: linear-gradient(135deg, #f4dfa8, #8f6c2a);
+  color: #050505;
+  font-weight: 600;
 }
 .btn-primary:hover { background: var(--accent-light); transform: translateY(-1px); box-shadow: 0 4px 15px var(--accent-glow); }
 .btn-danger {
