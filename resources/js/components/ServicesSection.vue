@@ -1,6 +1,5 @@
 <template>
   <section id="services" class="services section">
-    <img :src="'/assets/img/smelt-resume.svg'" alt="" class="services-bg" data-aos="fade-in">
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
       <h2>Services</h2>
@@ -43,32 +42,6 @@ export default {
   position: relative;
 }
 
-.services-bg {
-  position: absolute;
-  inset: 0;
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: 1;
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%);
-  mask-image: linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%);
-  animation: slowZoom 18s ease-in-out infinite alternate;
-  transform-origin: center center;
-}
-
-@keyframes slowZoom {
-  0%   { transform: scale(1); }
-  100% { transform: scale(1.08); }
-}
-
-.services::before {
-  content: "";
-  background: rgba(6, 6, 6, 0.75);
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-}
 
 .services .container {
   position: relative;

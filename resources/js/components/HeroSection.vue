@@ -1,14 +1,6 @@
 <template>
   <section id="hero" class="hero section dark-background">
 
-    <!-- Background image: always use the preloaded static path unless a real URL is stored in DB -->
-    <img
-      :src="heroImageSrc"
-      alt="Hero background"
-      fetchpriority="high"
-      loading="eager"
-      data-aos="fade-in"
-    >
 
     <!-- Main content -->
     <div class="hero-content container d-flex flex-column align-items-center justify-content-center text-center">
@@ -104,12 +96,6 @@ export default {
     },
   },
   setup(props) {
-    const STATIC_HERO = '/assets/img/smelt-hero.svg';
-
-    // LCP fix: base64 images from DB bypass the preloaded resource and slow LCP.
-    // Only use a non-base64 URL; otherwise fall back to the preloaded static image.
-    const heroImageSrc = computed(() => '/assets/img/smelt-hero.svg');
-
     const nameChars = computed(() => {
       if (!props.personalInfo || !props.personalInfo.name) return [];
       return props.personalInfo.name.split('');
@@ -133,7 +119,6 @@ export default {
     });
 
     return {
-      heroImageSrc,
       nameChars,
     };
   },
@@ -272,12 +257,12 @@ export default {
 .hero-btn--resume {
   background: linear-gradient(135deg, #e5c079, #8f6c2a);
   color: #fff;
-  box-shadow: 0 6px 24px rgba(229, 192, 121, 0.4);
+  box-shadow: 0 6px 24px rgba(14, 165, 233, 0.4);
 }
 
 .hero-btn--resume:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 32px rgba(229, 192, 121, 0.6);
+  box-shadow: 0 12px 32px rgba(14, 165, 233, 0.6);
   color: #fff;
 }
 

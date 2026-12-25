@@ -115,14 +115,6 @@
       text-align: center;
       overflow: hidden;
     }
-    #static-hero img.sh-bg {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: 0.45;
-    }
     #static-hero .sh-content {
       position: relative;
       z-index: 2;
@@ -248,7 +240,6 @@
 
   <!-- ⚡ Static hero — visible INSTANTLY, replaced by Vue when ready -->
   <div id="static-hero" aria-hidden="true">
-    <img class="sh-bg" src="/assets/img/smelt-hero.svg" alt="" fetchpriority="high">
     <div class="sh-content">
       <div class="sh-badge">
         <span class="sh-dot"></span>

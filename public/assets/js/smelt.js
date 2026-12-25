@@ -51,14 +51,6 @@ function enhance(){
     extra.appendChild(term);hc.appendChild(extra);typeTerm(term.querySelector('pre'));particles(hero);
     var marq=el('<div class="smelt-marquee" aria-hidden="true"><div>'+('<span>Laravel ✦ Vue.js ✦ SaaS ✦ ERP ✦ REST APIs ✦ Sanctum ✦ Filament ✦ Redis ✦ Payments ✦ </span>').repeat(4)+'</div></div>');
     hero.after(marq);}
-  var prof=document.querySelector('#about .profile-img');
-  if(prof&&!done.about){prof.src='/assets/img/smelt-about.svg';done.about=1;}
-  var resume=document.querySelector('#resume .container.section-title');
-  if(resume&&!done.resume){resume.after(photo('/assets/img/smelt-resume.svg','smelt-banner','Mohamed Reda Keshk'));done.resume=1;}
-  var port=document.querySelector('#portfolio .container.section-title');
-  if(port&&!done.port){port.after(photo('/assets/img/smelt-projects.svg','smelt-banner','Mohamed Reda Keshk'));done.port=1;}
-  var contact=document.querySelector('#contact .container.section-title');
-  if(contact&&!done.contact){contact.after(photo('/assets/img/smelt-contact.svg','smelt-banner wide','Mohamed Reda Keshk'));done.contact=1;}
 }
 enhance();
 new MutationObserver(enhance).observe(document.body,{childList:true,subtree:true});
