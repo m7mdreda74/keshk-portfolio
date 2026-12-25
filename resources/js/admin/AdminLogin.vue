@@ -7,9 +7,7 @@
 
     <div class="login-card">
       <!-- Logo / Icon -->
-      <div class="login-icon">
-        <i class="bi bi-shield-lock"></i>
-      </div>
+      <img class="login-logo" :src="'/assets/img/smelt-logo.svg'" alt="Keshk">
 
       <h1 class="login-title">Admin Dashboard</h1>
       <p class="login-sub">Keshk Portfolio Control Panel</p>
@@ -111,13 +109,13 @@ export default {
 }
 .blob-2 {
   width: 400px; height: 400px;
-  background: #ff6b9d;
+  background: #8f6c2a;
   bottom: -100px; right: -100px;
   animation-delay: 3s;
 }
 .blob-3 {
   width: 300px; height: 300px;
-  background: #00d2ff;
+  background: #e5c079;
   top: 50%; left: 60%;
   animation-delay: 6s;
 }
@@ -136,7 +134,7 @@ export default {
   width: 100%;
   max-width: 420px;
   text-align: center;
-  box-shadow: 0 24px 64px rgba(0,0,0,0.5), 0 0 0 1px rgba(108,99,255,0.1);
+  box-shadow: 0 24px 64px rgba(0,0,0,0.5), 0 0 0 1px rgba(229,192,121,0.18);
   animation: cardIn 0.5s ease;
 }
 @keyframes cardIn {
@@ -211,4 +209,5 @@ export default {
   border-radius: var(--radius-sm);
   margin-top: 0.25rem;
 }
+.login-logo{width:min(300px,80%);height:auto;margin:0 auto 1.5rem;display:block;filter:drop-shadow(0 0 22px rgba(229,192,121,.45))}
 </style>

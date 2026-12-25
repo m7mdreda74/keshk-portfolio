@@ -1,11 +1,14 @@
 <template>
   <section id="contact" class="contact section">
-    <img :src="'/assets/img/smelt-contact.svg'" alt="" class="contact-bg" data-aos="fade-in">
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
       <h2>Contact</h2>
       <p>Have a question or project idea? Feel free to send a message!</p>
     </div><!-- End Section Title -->
+
+    <figure class="smelt-photo smelt-section-photo smelt-contact-photo" data-aos="fade-up">
+      <img :src="'/assets/img/smelt-contact.svg'" alt="Mohamed Reda Keshk" loading="lazy">
+    </figure>
 
     <div class="container" data-aos="fade-up" data-aos-delay="100">
       <div class="info-wrap" data-aos="fade-up" data-aos-delay="200">

@@ -1,11 +1,14 @@
 <template>
   <section id="portfolio" class="portfolio section">
-    <img :src="'/assets/img/smelt-projects.svg'" alt="" class="portfolio-bg" data-aos="fade-in">
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
       <h2>Portfolio</h2>
       <p>A curated showcase of scalable SaaS platforms, enterprise ERP systems, REST APIs, and full-stack web applications.</p>
     </div><!-- End Section Title -->
+
+    <figure class="smelt-photo smelt-section-photo smelt-projects-photo" data-aos="fade-up">
+      <img :src="'/assets/img/smelt-projects.svg'" alt="Mohamed Reda Keshk" loading="lazy">
+    </figure>
 
     <div class="container">
       <div class="isotope-layout">
@@ -194,7 +197,7 @@ export default {
   flex-wrap: wrap;
   gap: 8px;
   padding: 6px 10px;
-  background: rgba(10, 10, 10, 0.75);
+  background: rgba(18, 14, 28, 0.75);
   border: 1px solid rgba(229,192,121, 0.22);
   border-radius: 40px;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
@@ -352,7 +355,7 @@ export default {
 .portfolio-img-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(5, 5, 5, 0.95) 0%, rgba(5, 5, 5, 0.5) 60%, rgba(5, 5, 5, 0.1) 100%);
+  background: linear-gradient(to top, rgba(10, 6, 18, 0.95) 0%, rgba(10, 6, 18, 0.5) 60%, rgba(10, 6, 18, 0.1) 100%);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;

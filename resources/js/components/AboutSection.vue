@@ -135,8 +135,8 @@ export default {
 /* ── Profile image wrapper ── */
 .profile-img-wrapper {
   position: relative;
-  width: 200px;
-  height: 200px;
+  width: min(250px, 72vw);
+  aspect-ratio: 1.08;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -144,9 +144,9 @@ export default {
 
 /* The actual image — circular */
 .profile-img {
-  width: 176px;
-  height: 176px;
-  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
   object-fit: cover;
   object-position: center top;
   position: relative;
@@ -163,6 +163,7 @@ export default {
 
 /* Rotating gradient ring behind the image */
 .profile-ring {
+  display: none;
   position: absolute;
   inset: 0;
   border-radius: 50%;
