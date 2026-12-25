@@ -2,7 +2,7 @@
   <header id="header" class="header d-flex align-items-center sticky-top">
     <div class="container-fluid px-lg-5 px-3 position-relative d-flex align-items-center justify-content-between">
       <a href="#hero" class="logo d-flex align-items-center">
-        <img :src="'/assets/img/logo.png'" alt="Keshk">
+        <img :src="'/assets/img/smelt-logo.svg'" alt="Keshk">
       </a>
 
       <nav id="navmenu" class="navmenu">

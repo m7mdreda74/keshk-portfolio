@@ -24,7 +24,7 @@
     "name": "Mohamed Reda Keshk",
     "alternateName": ["Keshk", "كشك", "محمد كشك"],
     "url": "https://keshk-portfolio.vercel.app/",
-    "image": "https://keshk-portfolio.vercel.app/assets/img/profile-img.png",
+    "image": "https://keshk-portfolio.vercel.app/assets/img/smelt-about.svg",
     "jobTitle": "Backend Developer",
     "description": "Backend Developer specializing in Laravel, PHP, RESTful APIs, and SaaS architecture.",
     "knowsAbout": ["Laravel", "PHP", "Vue.js", "RESTful API", "SaaS", "MySQL", "Backend Development"],
@@ -64,20 +64,20 @@
   <meta property="og:url" content="https://keshk-portfolio.vercel.app/">
   <meta property="og:title" content="Mohamed Keshk — Backend Developer Portfolio">
   <meta property="og:description" content="Backend Developer specializing in Laravel, PHP, RESTful APIs, and SaaS architecture.">
-  <meta property="og:image" content="https://keshk-portfolio.vercel.app/assets/img/hero-img.png">
+  <meta property="og:image" content="https://keshk-portfolio.vercel.app/assets/img/smelt-hero.svg">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Mohamed Keshk — Backend Developer Portfolio">
   <meta name="twitter:description" content="Backend Developer specializing in Laravel, PHP, RESTful APIs, and SaaS architecture.">
-  <meta name="twitter:image" content="https://keshk-portfolio.vercel.app/assets/img/hero-img.png">
+  <meta name="twitter:image" content="https://keshk-portfolio.vercel.app/assets/img/smelt-hero.svg">
 
   <!-- Favicons -->
-  <link href="{{ asset('assets/img/favicon.png') }}" rel="icon">
-  <link href="{{ asset('assets/img/apple-touch-icon.png') }}" rel="apple-touch-icon">
+  <link href="{{ asset('assets/img/smelt-logo.svg') }}" rel="icon">
+  <link href="{{ asset('assets/img/smelt-logo.svg') }}" rel="apple-touch-icon">
 
   <!-- Preload hero image (LCP element) -->
-  <link rel="preload" as="image" href="/assets/img/hero-img.png">
+  <link rel="preload" as="image" href="/assets/img/smelt-hero.svg">
 
   <!-- Preconnect for fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -91,7 +91,6 @@
   <link href="{{ asset('assets/vendor/bootstrap-icons/bootstrap-icons.css') }}" rel="stylesheet">
   <link href="{{ asset('assets/css/main.css') }}" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link href="{{ asset('assets/css/smelt.css') }}" rel="stylesheet">
 
   <!-- Non-critical CSS → loaded async (not needed for first paint) -->
   <link rel="preload" as="style" href="{{ asset('assets/vendor/aos/aos.css') }}" onload="this.onload=null;this.rel='stylesheet'">
@@ -99,16 +98,17 @@
   <link rel="preload" as="style" href="{{ asset('assets/vendor/swiper/swiper-bundle.min.css') }}" onload="this.onload=null;this.rel='stylesheet'">
 
   @vite(['resources/js/app.js', 'resources/css/app.css'])
+  <link href="{{ asset('assets/css/smelt.css') }}" rel="stylesheet">
 
   <style>
     /* Prevent white flash — dark background shows immediately */
-    html, body { overflow-x: hidden !important; max-width: 100vw; background: #0a0612; }
+    html, body { overflow-x: hidden !important; max-width: 100vw; background: #050505; }
 
     /* ── Static hero shown instantly before Vue loads ── */
     #static-hero {
       position: relative;
       min-height: 100vh;
-      background: #0a0612;
+      background: #050505;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -135,9 +135,9 @@
       gap: 8px;
       padding: 6px 18px;
       border-radius: 999px;
-      border: 1px solid rgba(144,99,255,.35);
-      background: rgba(144,99,255,.08);
-      color: #c084fc;
+      border: 1px solid rgba(229,192,121,.35);
+      background: rgba(229,192,121,.08);
+      color: #f4dfa8;
       font-size: 13px;
       margin-bottom: 20px;
     }
@@ -154,7 +154,7 @@
       color: #fff !important;
       margin-bottom: 12px;
     }
-    #static-hero h1 span { color: #c084fc; }
+    #static-hero h1 span { color: #f4dfa8; }
     #static-hero p {
       font-size: clamp(1rem, 2.5vw, 1.4rem);
       color: rgba(255,255,255,.7);
@@ -172,14 +172,14 @@
       margin: 6px;
     }
     #static-hero .sh-btn-primary {
-      background: linear-gradient(135deg,#9063ff,#c084fc);
+      background: linear-gradient(135deg,#e5c079,#f4dfa8);
       color: #fff;
-      box-shadow: 0 6px 24px rgba(144,99,255,.45);
+      box-shadow: 0 6px 24px rgba(229,192,121,.45);
     }
     #static-hero .sh-btn-outline {
-      border: 1.5px solid rgba(144,99,255,.45);
-      color: #c084fc;
-      background: rgba(144,99,255,.06);
+      border: 1.5px solid rgba(229,192,121,.45);
+      color: #f4dfa8;
+      background: rgba(229,192,121,.06);
     }
     #static-hero .sh-tagline {
       font-size: 12px;
@@ -248,7 +248,7 @@
 
   <!-- ⚡ Static hero — visible INSTANTLY, replaced by Vue when ready -->
   <div id="static-hero" aria-hidden="true">
-    <img class="sh-bg" src="/assets/img/hero-img.png" alt="" fetchpriority="high">
+    <img class="sh-bg" src="/assets/img/smelt-hero.svg" alt="" fetchpriority="high">
     <div class="sh-content">
       <div class="sh-badge">
         <span class="sh-dot"></span>

@@ -1,6 +1,6 @@
 <template>
   <section id="services" class="services section">
-    <img :src="'/assets/img/srvc-img.png'" alt="" class="services-bg" data-aos="fade-in">
+    <img :src="'/assets/img/smelt-resume.svg'" alt="" class="services-bg" data-aos="fade-in">
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
       <h2>Services</h2>

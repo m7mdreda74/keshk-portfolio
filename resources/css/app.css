@@ -12,20 +12,20 @@
 
 /* Custom Deep Blue & Purple Dark Mode Styling */
 :root {
-  --background-color: #070913 !important;
-  --default-color: #a4b3d6 !important;
+  --background-color: #050505 !important;
+  --default-color: #cbbfa5 !important;
   --heading-color: #ffffff !important;
-  --accent-color: #9063ff !important;
-  --surface-color: #0e1227 !important;
+  --accent-color: #e5c079 !important;
+  --surface-color: #0a0a0a !important;
   --contrast-color: #ffffff !important;
 
   /* Nav Menu Colors */
-  --nav-color: #a4b3d6 !important;
-  --nav-hover-color: #9063ff !important;
-  --nav-mobile-background-color: #0e1227 !important;
-  --nav-dropdown-background-color: #0e1227 !important;
-  --nav-dropdown-color: #a4b3d6 !important;
-  --nav-dropdown-hover-color: #9063ff !important;
+  --nav-color: #cbbfa5 !important;
+  --nav-hover-color: #e5c079 !important;
+  --nav-mobile-background-color: #0a0a0a !important;
+  --nav-dropdown-background-color: #0a0a0a !important;
+  --nav-dropdown-color: #cbbfa5 !important;
+  --nav-dropdown-hover-color: #e5c079 !important;
 }
 
 /* Ensure body has correct background and smooth transition */
@@ -46,11 +46,11 @@ h1, h2, h3, h4, h5, h6 {
 .light-background, 
 .dark-background, 
 .accent-background {
-  --background-color: #070913 !important;
-  --default-color: #a4b3d6 !important;
+  --background-color: #050505 !important;
+  --default-color: #cbbfa5 !important;
   --heading-color: #ffffff !important;
-  --accent-color: #9063ff !important;
-  --surface-color: #0e1227 !important;
+  --accent-color: #e5c079 !important;
+  --surface-color: #0a0a0a !important;
   --contrast-color: #ffffff !important;
   background-color: var(--background-color) !important;
   color: var(--default-color) !important;
@@ -67,8 +67,8 @@ section, .section {
 .services .service-item,
 .contact .info-wrap,
 .contact .php-email-form {
-  background: linear-gradient(145deg, #0e1227, #0b0e20) !important;
-  border: 1px solid rgba(144, 99, 255, 0.15) !important;
+  background: linear-gradient(145deg, #0a0a0a, #0a0a0a) !important;
+  border: 1px solid rgba(229,192,121, 0.15) !important;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
   border-radius: 16px !important;
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
@@ -76,15 +76,15 @@ section, .section {
 
 /* Contact section mailto link */
 .contact .contact-email-link {
-  color: #c084fc;
+  color: #f4dfa8;
   text-decoration: none;
   border-bottom: 1px solid transparent;
   transition: color 0.25s ease, border-color 0.25s ease;
 }
 
 .contact .contact-email-link:hover {
-  color: #9063ff;
-  border-bottom-color: #9063ff;
+  color: #e5c079;
+  border-bottom-color: #e5c079;
 }
 
 /* Service items interactive hover & glow */
@@ -95,8 +95,8 @@ section, .section {
 
 .services .service-item:hover {
   transform: translateY(-8px) scale(1.02) !important;
-  border-color: rgba(144, 99, 255, 0.5) !important;
-  box-shadow: 0 20px 40px rgba(144, 99, 255, 0.2) !important;
+  border-color: rgba(229,192,121, 0.5) !important;
+  box-shadow: 0 20px 40px rgba(229,192,121, 0.2) !important;
 }
 
 /* Service item icon micro-animation on hover */
@@ -121,8 +121,8 @@ section, .section {
 
 .portfolio .portfolio-filters li {
   color: var(--default-color) !important;
-  background-color: rgba(144, 99, 255, 0.06) !important;
-  border: 1px solid rgba(144, 99, 255, 0.15) !important;
+  background-color: rgba(229,192,121, 0.06) !important;
+  border: 1px solid rgba(229,192,121, 0.15) !important;
   padding: 10px 24px !important;
   font-size: 15px !important;
   font-weight: 500 !important;
@@ -134,18 +134,18 @@ section, .section {
 }
 
 .portfolio .portfolio-filters li:hover {
-  background-color: rgba(144, 99, 255, 0.15) !important;
+  background-color: rgba(229,192,121, 0.15) !important;
   border-color: var(--accent-color) !important;
   transform: translateY(-2px) !important;
   color: #ffffff !important;
-  box-shadow: 0 6px 15px rgba(144, 99, 255, 0.15) !important;
+  box-shadow: 0 6px 15px rgba(229,192,121, 0.15) !important;
 }
 
 .portfolio .portfolio-filters li.filter-active {
   background-color: var(--accent-color) !important;
   color: var(--contrast-color) !important;
   border-color: var(--accent-color) !important;
-  box-shadow: 0 8px 25px rgba(144, 99, 255, 0.35) !important;
+  box-shadow: 0 8px 25px rgba(229,192,121, 0.35) !important;
   transform: translateY(-2px) !important;
 }
 
@@ -170,7 +170,7 @@ section, .section {
   background: rgba(14, 18, 39, 0.8) !important;
   backdrop-filter: blur(12px) !important;
   -webkit-backdrop-filter: blur(12px) !important;
-  border: 1px solid rgba(144, 99, 255, 0.25) !important;
+  border: 1px solid rgba(229,192,121, 0.25) !important;
   border-radius: 12px !important;
   box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5) !important;
   transform: translateY(20px) !important;
@@ -202,7 +202,7 @@ section, .section {
 
 /* Resume Item interactive hover state */
 .resume .resume-item {
-  border-left-color: rgba(144, 99, 255, 0.25) !important;
+  border-left-color: rgba(229,192,121, 0.25) !important;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
 }
 
@@ -215,8 +215,8 @@ section, .section {
 }
 
 .resume .resume-item h5 {
-  background-color: rgba(144, 99, 255, 0.1) !important;
-  color: #c084fc !important;
+  background-color: rgba(229,192,121, 0.1) !important;
+  color: #f4dfa8 !important;
   border-radius: 6px;
   padding: 6px 16px !important;
   font-size: 14px !important;
@@ -238,7 +238,7 @@ section, .section {
 .contact .php-email-form input[type=email],
 .contact .php-email-form textarea {
   background-color: rgba(7, 9, 19, 0.7) !important;
-  border: 1px solid rgba(144, 99, 255, 0.15) !important;
+  border: 1px solid rgba(229,192,121, 0.15) !important;
   color: #ffffff !important;
   border-radius: 10px !important;
   padding: 12px 18px !important;
@@ -249,7 +249,7 @@ section, .section {
 .contact .php-email-form input[type=email]:focus,
 .contact .php-email-form textarea:focus {
   border-color: var(--accent-color) !important;
-  box-shadow: 0 0 12px rgba(144, 99, 255, 0.25) !important;
+  box-shadow: 0 0 12px rgba(229,192,121, 0.25) !important;
   background-color: rgba(14, 18, 39, 0.9) !important;
 }
 
@@ -262,7 +262,7 @@ section, .section {
 /* Contact form submit button pulse animation */
 .contact .php-email-form button[type=submit] {
   background: var(--accent-color) !important;
-  box-shadow: 0 4px 15px rgba(144, 99, 255, 0.3) !important;
+  box-shadow: 0 4px 15px rgba(229,192,121, 0.3) !important;
   font-weight: 600;
   letter-spacing: 0.5px;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
@@ -270,8 +270,8 @@ section, .section {
 
 .contact .php-email-form button[type=submit]:hover {
   transform: translateY(-2px) !important;
-  box-shadow: 0 8px 25px rgba(144, 99, 255, 0.5) !important;
-  background-color: #814bfb !important;
+  box-shadow: 0 8px 25px rgba(229,192,121, 0.5) !important;
+  background-color: #c9a35c !important;
 }
 
 /* Header customization */
@@ -381,7 +381,7 @@ section, .section {
 }
 
 .scroll-top:hover {
-  background-color: #814bfb !important;
+  background-color: #c9a35c !important;
   transform: translateY(-3px) scale(1.05) !important;
 }
 
@@ -397,13 +397,13 @@ section, .section {
 
 @keyframes pulseGlow {
   0% {
-    box-shadow: 0 0 0 0 rgba(144, 99, 255, 0.5);
+    box-shadow: 0 0 0 0 rgba(229,192,121, 0.5);
   }
   70% {
-    box-shadow: 0 0 0 12px rgba(144, 99, 255, 0);
+    box-shadow: 0 0 0 12px rgba(229,192,121, 0);
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(144, 99, 255, 0);
+    box-shadow: 0 0 0 0 rgba(229,192,121, 0);
   }
 }
 
@@ -467,7 +467,7 @@ section, .section {
 .section-title h2 {
   position: relative;
   display: inline-block;
-  background: linear-gradient(90deg, #ffffff 0%, #c084fc 40%, #9063ff 55%, #ffffff 100%);
+  background: linear-gradient(90deg, #ffffff 0%, #f4dfa8 40%, #e5c079 55%, #ffffff 100%);
   background-size: 300% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -950,7 +950,7 @@ canvas {
     opacity: 1;
     visibility: visible;
     padding: 14px 16px 18px !important;
-    border-top: 1px solid rgba(144, 99, 255, 0.22);
+    border-top: 1px solid rgba(229,192,121, 0.22);
     border-bottom: 0;
     border-radius: 0 0 12px 12px;
     box-shadow: none;
