@@ -90,6 +90,8 @@
   <link href="{{ asset('assets/vendor/bootstrap/css/bootstrap.min.css') }}" rel="stylesheet">
   <link href="{{ asset('assets/vendor/bootstrap-icons/bootstrap-icons.css') }}" rel="stylesheet">
   <link href="{{ asset('assets/css/main.css') }}" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link href="{{ asset('assets/css/smelt.css') }}" rel="stylesheet">
 
   <!-- Non-critical CSS → loaded async (not needed for first paint) -->
   <link rel="preload" as="style" href="{{ asset('assets/vendor/aos/aos.css') }}" onload="this.onload=null;this.rel='stylesheet'">
@@ -238,7 +240,9 @@
     }
   </style>
 </head>
-<body class="index-page">
+<body class="index-page smelt">
+  <div id="smelt-splash" aria-hidden="true"><img src="/assets/img/smelt-logo.svg" alt=""><div class="smelt-splash-word"><span>K</span><span>E</span><span>S</span><span>H</span><span>K</span></div><div class="smelt-splash-bar"><i></i></div><p>CODE THAT TURNS TO GOLD</p></div>
+  <div id="smelt-progress"></div><canvas id="smelt-dust"></canvas><div id="smelt-cursor"></div>
 
   <div id="app"></div>
 
@@ -271,5 +275,6 @@
   <script src="{{ asset('assets/vendor/isotope-layout/isotope.pkgd.min.js') }}" defer></script>
   <script src="{{ asset('assets/vendor/swiper/swiper-bundle.min.js') }}" defer></script>
 
+  <script src="{{ asset('assets/js/smelt.js') }}" defer></script>
 </body>
 </html>
