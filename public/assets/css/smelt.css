@@ -167,3 +167,26 @@ html{scrollbar-color:#8f6c2a #050505}::-webkit-scrollbar{width:10px}::-webkit-sc
   .about img.profile-img{width:170px;height:170px}
   .smelt-resume-photo{width:min(190px,64vw)}
 }
+
+/* ===== Round-2 improvements 2026-12-26 (reviewer measurements) ===== */
+/* 2. wide screenshots (ratio>2): 2/1 box, still contain = 0% crop, no 64px bars */
+#portfolio .portfolio-img-wrap.is-wide{aspect-ratio:2/1}
+/* 1. desktop: 3 columns above 1400px (works was 50% of 11285px page) */
+@media(min-width:1400px){
+  #portfolio .portfolio-item{width:33.333333%}
+  #portfolio .desc-title{font-size:17px}
+}
+/* 6. mobile: 2 cards per row from 480px up */
+@media(min-width:480px) and (max-width:767px){
+  #portfolio .portfolio-item{width:50%}
+  #portfolio .isotope-container{--bs-gutter-x:14px;--bs-gutter-y:14px}
+  #portfolio .portfolio-desc-dropdown{padding:11px 12px 13px!important}
+  #portfolio .desc-title{font-size:14.5px}
+  #portfolio .desc-text{font-size:12.5px}
+  #portfolio .desc-footer{display:none}
+}
+/* small phones: keep 1 column readable, just tighter */
+@media(max-width:479px){
+  #portfolio .desc-text{-webkit-line-clamp:2}
+  #portfolio .portfolio-filters-wrapper{margin-bottom:18px!important}
+}

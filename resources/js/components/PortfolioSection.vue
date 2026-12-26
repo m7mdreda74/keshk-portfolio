@@ -34,14 +34,8 @@
             
             <div class="portfolio-card-inner">
               <!-- Image Wrapper with hover overlay for Title & Links -->
-              <div class="portfolio-img-wrap">
-                <!-- Floating Category Badge -->
-                <div class="portfolio-card-badge" :class="'badge-' + (project.category || '').toLowerCase()">
-                  <i :class="getCategoryIcon(project.category)" class="me-1"></i>
-                  {{ capitalize(project.category) }}
-                </div>
-
-                <img :src="imgSrc(project, 800)" :srcset="imgSrcset(project)" sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 646px" width="1280" height="800" loading="lazy" decoding="async" class="img-fluid" :alt="project.title">
+              <div class="portfolio-img-wrap" :class="{ 'is-wide': wideIds.has(project.id) }">
+                <img :src="imgSrc(project, 800)" :srcset="imgSrcset(project)" sizes="(max-width: 479px) 92vw, (max-width: 767px) 46vw, (max-width: 1399px) 46vw, 424px" width="1280" height="800" loading="lazy" decoding="async" class="img-fluid" :alt="project.title" @load="onImgLoad(project, $event)">
                 
                 <!-- Overlay (Visible on Hover over Image) -->
                 <div class="portfolio-img-overlay">
@@ -101,6 +95,8 @@ export default {
   },
   setup(props) {
     const selectedFilter = ref('*');
+    const wideIds = ref(new Set([4, 6, 12, 14])); // natural ratio > 2 (Shopee 2.39 etc.)
+    const onImgLoad = (project, e) => { const i = e.target; if (i.naturalHeight && i.naturalWidth / i.naturalHeight > 2 && !wideIds.value.has(project.id)) { wideIds.value = new Set([...wideIds.value, project.id]); } };
     let lightboxInstance = null;
 
     // Explicit order for categories: SaaS -> ERP -> API -> Web
@@ -184,6 +180,8 @@ export default {
       getCategoryIcon,
       imgSrc,
       imgSrcset,
+      wideIds,
+      onImgLoad,
     };
   },
 };
