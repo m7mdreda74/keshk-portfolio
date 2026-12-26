@@ -11,6 +11,7 @@
                 <img
                   :src="'/assets/img/smelt-about.svg'"
                   class="profile-img"
+                  width="440" height="440" loading="lazy" decoding="async"
                   alt="Profile Photo"
                 >
               </div>

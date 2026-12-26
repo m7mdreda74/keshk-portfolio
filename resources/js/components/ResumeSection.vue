@@ -6,12 +6,15 @@
       <p>My academic credentials and professional work experience history timeline.</p>
     </div><!-- End Section Title -->
 
-    <figure class="smelt-photo smelt-section-photo smelt-resume-photo" data-aos="fade-up">
-      <img :src="'/assets/img/smelt-resume.svg'" alt="Mohamed Reda Keshk" loading="lazy">
-    </figure>
-
     <div class="container">
       <div class="row">
+        <div class="col-lg-3 d-flex justify-content-center align-items-start" data-aos="fade-up">
+          <figure class="smelt-photo smelt-resume-photo">
+            <img :src="'/assets/img/smelt-resume.svg'" alt="Mohamed Reda Keshk" width="440" height="440" loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <div class="col-lg-9">
+          <div class="row">
         <!-- Education Column -->
         <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
           <h3 class="resume-title">Education</h3>
@@ -31,6 +34,8 @@
             <h5>{{ item.duration }}</h5>
             <p><em>{{ item.organization }}</em></p>
             <p>{{ item.description }}</p>
+          </div>
+        </div>
           </div>
         </div>
       </div>

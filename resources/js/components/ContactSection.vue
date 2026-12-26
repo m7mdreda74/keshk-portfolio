@@ -6,11 +6,11 @@
       <p>Have a question or project idea? Feel free to send a message!</p>
     </div><!-- End Section Title -->
 
-    <figure class="smelt-photo smelt-section-photo smelt-contact-photo" data-aos="fade-up">
-      <img :src="'/assets/img/smelt-contact.svg'" alt="Mohamed Reda Keshk" loading="lazy">
-    </figure>
-
     <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="smelt-contact-top">
+        <figure class="smelt-photo smelt-contact-photo" data-aos="fade-up">
+          <img :src="'/assets/img/smelt-contact.svg'" alt="Mohamed Reda Keshk" width="840" height="560" loading="lazy" decoding="async">
+        </figure>
       <div class="info-wrap" data-aos="fade-up" data-aos-delay="200">
         <div class="row gy-5">
           <div class="col-lg-4">
@@ -43,6 +43,7 @@
             </div>
           </div><!-- End Info Item -->
         </div>
+      </div>
       </div>
 
       <form @submit.prevent="handleSubmit" class="php-email-form" data-aos="fade-up" data-aos-delay="300">
