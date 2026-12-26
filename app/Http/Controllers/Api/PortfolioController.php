@@ -66,10 +66,20 @@ class PortfolioController extends Controller
      * The stored value (base64 data URI or public path) is untouched,
      * keeping admin image editing exactly as before.
      */
-    public function image(Request $request, Project $project): Response
+    public function image(Request $request, Project $project): Response|\Illuminate\Http\RedirectResponse
     {
         $width = max(240, min(1600, (int) $request->query('w', 800)));
         $stored = (string) $project->image;
+
+        // Pre-optimized WebP (1200w) shipped in the repo, keyed by a hash of
+        // the stored value: an admin image edit changes the hash, so stale
+        // optimized files are never served for new uploads.
+        $hash = substr(md5((string) $project->updated_at . $stored), 0, 8);
+        $opt = 'assets/img/portfolio-opt/opt-' . $project->id . '-' . $hash . '.svg';
+        if (is_file(public_path($opt))) {
+            return redirect('/' . $opt, 302)
+                ->header('Cache-Control', 'public, max-age=31536000, immutable');
+        }
 
         if (str_starts_with($stored, 'data:')) {
             $binary = base64_decode(substr($stored, strpos($stored, ',') + 1), true);
@@ -84,6 +94,18 @@ class PortfolioController extends Controller
             return response('', 304)->header('ETag', $etag);
         }
 
+        if (!function_exists('imagecreatefromstring')) {
+            // No GD on this runtime: serve the stored original as a file
+            // (still avoids inline base64; admin edits keep working).
+            $mime = str_starts_with($stored, 'data:')
+                ? substr($stored, 5, strpos($stored, ';') - 5)
+                : (mime_content_type(public_path(ltrim($stored, '/'))) ?: 'image/jpeg');
+            return response($binary, 200, [
+                'Content-Type' => $mime,
+                'Cache-Control' => 'public, max-age=86400',
+                'ETag' => $etag,
+            ]);
+        }
         $src = @imagecreatefromstring($binary);
         if ($src === false) {
             return response($binary, 200, ['Content-Type' => 'image/jpeg']);
