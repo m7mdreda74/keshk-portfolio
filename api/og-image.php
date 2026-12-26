@@ -3,7 +3,7 @@
 // Stored base64 because repo writes are UTF-8 text only; new filename busts old preview caches.
 header('Content-Type: image/jpeg');
 header('Cache-Control: public, max-age=31536000, immutable');
-header('Content-Length: '.strlen($img = base64_decode(
+$img = base64_decode(
   '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIj' .
   'JSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQk' .
   'JCQkJCQkJCT/wAARCAJ2BLADASIAAhEBAxEB/8QAHAAAAgMBAQEBAAAAAAAAAAAAAAECAwQFBgcI/8QAXBAAAQMCBAQDBAUHBQsI' .
@@ -967,5 +967,6 @@ header('Content-Length: '.strlen($img = base64_decode(
   'SYyOdtqDqkSIVZqHkYQhbkZ2WY9UboQtB6AKJqnYShCkRWXk9UplCFtBKJlCEATCUoQqgQhCAO6SEICUShCA3QhCARCEIGiOaEID' .
   'YwkhCAlEoQgE0IQKY2RMoQgJQhCAlAQhA0IQiiYT5IQpQ2kCZEoJBQhFGkbKMIQjJgaIQhBNrQWOM7QoShCKaJJ+AhCECRmQhAon' .
   'VCEJAk0IVQk0IQATGqEIBKUIQAKR3QhASiUIQJMIQgEFCECQhCAQhCAQhCAQhCAQhCATQhAkIQgEIQgEIQg//9k='
-)));
+);
+header('Content-Length: '.strlen($img));
 echo $img;
