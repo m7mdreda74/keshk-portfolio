@@ -8,9 +8,9 @@
   <meta name="google-site-verification" content="hgqGWeh38gPcBQuhPcYlM_Nf7D9NBDLc7ZBB3HEFc6U">
 
   <!-- Primary Meta Tags -->
-  <title>Mohamed Keshk — Backend Developer | Laravel & Vue.js Portfolio</title>
-  <meta name="description" content="Portfolio of Mohamed Keshk (كشك), a Backend Developer specializing in Laravel, PHP, RESTful APIs, and SaaS architecture. Available for freelance and full-time opportunities.">
-  <meta name="keywords" content="Mohamed Keshk, Keshk, كشك, محمد كشك, Backend Developer, Laravel Developer Egypt, PHP Developer, Vue.js, RESTful API, SaaS, Portfolio">
+  <title>Mohamed Reda Keshk — Full-Stack Developer | Laravel & Vue.js Portfolio</title>
+  <meta name="description" content="Portfolio of Mohamed Reda Keshk (محمد رضا كشك). Full-Stack Developer with 2 years of experience building Laravel, PHP and Vue.js web apps, REST APIs, SaaS and ERP platforms. Available for freelance and full-time opportunities.">
+  <meta name="keywords" content="Mohamed Reda Keshk, Mohamed Keshk, Keshk, كشك, محمد رضا كشك, Full-Stack Developer, Laravel Developer Egypt, PHP Developer, Vue.js, RESTful API, SaaS, Portfolio">
   <meta name="author" content="Mohamed Reda Keshk">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://keshk-portfolio.vercel.app/">
@@ -24,10 +24,10 @@
     "name": "Mohamed Reda Keshk",
     "alternateName": ["Keshk", "كشك", "محمد كشك"],
     "url": "https://keshk-portfolio.vercel.app/",
-    "image": "https://keshk-portfolio.vercel.app/assets/img/smelt-about.svg",
-    "jobTitle": "Backend Developer",
-    "description": "Backend Developer specializing in Laravel, PHP, RESTful APIs, and SaaS architecture.",
-    "knowsAbout": ["Laravel", "PHP", "Vue.js", "RESTful API", "SaaS", "MySQL", "Backend Development"],
+    "image": "https://keshk-portfolio.vercel.app/assets/img/og-image-v2.jpg",
+    "jobTitle": "Full-Stack Developer",
+    "description": "Full-Stack Developer with 2 years of experience building Laravel, PHP and Vue.js web apps, REST APIs, SaaS and ERP platforms.",
+    "knowsAbout": ["Laravel", "PHP", "Vue.js", "RESTful API", "SaaS", "ERP", "MySQL", "Full-Stack Development"],
     "nationality": "Egyptian",
     "sameAs": [
       "https://github.com/m7mdreda74",
@@ -45,10 +45,10 @@
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Mohamed Keshk Portfolio",
+    "name": "Mohamed Reda Keshk Portfolio",
     "alternateName": "Keshk Portfolio",
     "url": "https://keshk-portfolio.vercel.app/",
-    "description": "Portfolio of Mohamed Keshk, Backend Developer specializing in Laravel and PHP.",
+    "description": "Portfolio of Mohamed Reda Keshk. Full-Stack Developer with 2 years of experience building Laravel, PHP and Vue.js web apps, REST APIs, SaaS and ERP platforms.",
     "author": {
       "@type": "Person",
       "name": "Mohamed Reda Keshk"
@@ -62,15 +62,20 @@
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://keshk-portfolio.vercel.app/">
-  <meta property="og:title" content="Mohamed Keshk — Backend Developer Portfolio">
-  <meta property="og:description" content="Backend Developer specializing in Laravel, PHP, RESTful APIs, and SaaS architecture.">
-  <meta property="og:image" content="https://keshk-portfolio.vercel.app/assets/img/smelt-hero.svg">
+  <meta property="og:title" content="Mohamed Reda Keshk — Full-Stack Developer">
+  <meta property="og:description" content="Full-Stack Developer with 2 years of experience building Laravel, PHP and Vue.js web apps, REST APIs, SaaS and ERP platforms.">
+  <meta property="og:image" content="https://keshk-portfolio.vercel.app/assets/img/og-image-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mohamed Reda Keshk — Full-Stack Developer">
+  <meta property="og:site_name" content="Mohamed Reda Keshk">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Mohamed Keshk — Backend Developer Portfolio">
-  <meta name="twitter:description" content="Backend Developer specializing in Laravel, PHP, RESTful APIs, and SaaS architecture.">
-  <meta name="twitter:image" content="https://keshk-portfolio.vercel.app/assets/img/smelt-hero.svg">
+  <meta name="twitter:title" content="Mohamed Reda Keshk — Full-Stack Developer">
+  <meta name="twitter:description" content="Full-Stack Developer with 2 years of experience building Laravel, PHP and Vue.js web apps, REST APIs, SaaS and ERP platforms.">
+  <meta name="twitter:image" content="https://keshk-portfolio.vercel.app/assets/img/og-image-v2.jpg">
 
   <!-- Favicons -->
   <link href="{{ asset('assets/img/smelt-logo.svg') }}" rel="icon">
@@ -246,7 +251,7 @@
         Available for work
       </div>
       <h1>I'm <span>Mohamed Reda Keshk</span></h1>
-      <p>A Backend Developer</p>
+      <p>A Full-Stack Developer</p>
       <p class="sh-tagline">Building Robust Systems · Clean APIs · Scalable Architectures</p>
       <div class="sh-btns">
         <a href="#about" class="sh-btn-primary"><i class="bi bi-person-lines-fill"></i> About Me</a>

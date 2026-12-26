@@ -21,12 +21,12 @@ Route::get('/sitemap.xml', function () {
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://keshk-portfolio.vercel.app/assets/img/hero-img.png</image:loc>
-      <image:title>Mohamed Keshk — Backend Developer Portfolio</image:title>
+      <image:loc>https://keshk-portfolio.vercel.app/assets/img/og-image-v2.jpg</image:loc>
+      <image:title>Mohamed Reda Keshk — Full-Stack Developer</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://keshk-portfolio.vercel.app/assets/img/profile-img.png</image:loc>
-      <image:title>Mohamed Keshk Profile Photo</image:title>
+      <image:loc>https://keshk-portfolio.vercel.app/assets/img/smelt-about.svg</image:loc>
+      <image:title>Mohamed Reda Keshk</image:title>
     </image:image>
   </url>
 </urlset>';
