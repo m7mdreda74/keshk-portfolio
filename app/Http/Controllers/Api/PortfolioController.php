@@ -11,6 +11,8 @@ use App\Models\Project;
 use App\Models\ResumeItem;
 use App\Models\Testimonial;
 use Illuminate\Http\JsonResponse;
+use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 
 class PortfolioController extends Controller
 {
@@ -44,9 +46,72 @@ class PortfolioController extends Controller
                 ];
                 $index = array_search($project->title, $order, true);
                 return $index === false ? count($order) + $project->id : $index;
-            })->values(),
+            })->values()->map(function ($project) {
+                // Serve screenshots as resized files instead of inline base64
+                // (audit 2026-12-26: API was 1.35MB, mostly base64 images).
+                if ($project->image) {
+                    $project->image = '/api/project-image/' . $project->id
+                        . '?v=' . substr(md5((string) $project->updated_at . $project->image), 0, 8);
+                }
+                return $project;
+            }),
             'resume_items'  => ResumeItem::all(),
             'testimonials'  => Testimonial::all(),
+        ]);
+    }
+
+    /**
+     * Serve a project screenshot resized to the requested width as WebP
+     * (JPEG fallback), so cards never download multi-MB originals.
+     * The stored value (base64 data URI or public path) is untouched,
+     * keeping admin image editing exactly as before.
+     */
+    public function image(Request $request, Project $project): Response
+    {
+        $width = max(240, min(1600, (int) $request->query('w', 800)));
+        $stored = (string) $project->image;
+
+        if (str_starts_with($stored, 'data:')) {
+            $binary = base64_decode(substr($stored, strpos($stored, ',') + 1), true);
+        } else {
+            $path = public_path(ltrim($stored, '/'));
+            $binary = is_file($path) ? file_get_contents($path) : false;
+        }
+        abort_if($binary === false || $binary === '', 404);
+
+        $etag = '"' . md5($binary . $width) . '"';
+        if ($request->header('If-None-Match') === $etag) {
+            return response('', 304)->header('ETag', $etag);
+        }
+
+        $src = @imagecreatefromstring($binary);
+        if ($src === false) {
+            return response($binary, 200, ['Content-Type' => 'image/jpeg']);
+        }
+        $sw = imagesx($src);
+        $sh = imagesy($src);
+        if ($sw > $width) {
+            $dst = imagescale($src, $width, (int) round($sh * $width / $sw));
+            if ($dst !== false) {
+                imagedestroy($src);
+                $src = $dst;
+            }
+        }
+        ob_start();
+        if (function_exists('imagewebp')) {
+            imagewebp($src, null, 82);
+            $type = 'image/webp';
+        } else {
+            imagejpeg($src, null, 85);
+            $type = 'image/jpeg';
+        }
+        $out = ob_get_clean();
+        imagedestroy($src);
+
+        return response($out, 200, [
+            'Content-Type' => $type,
+            'Cache-Control' => 'public, max-age=31536000, immutable',
+            'ETag' => $etag,
         ]);
     }
 }

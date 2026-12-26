@@ -18,6 +18,7 @@ use App\Http\Middleware\AdminAuthenticated;
 //  Public portfolio routes
 // ──────────────────────────────────────────
 Route::get('/portfolio-data', [PortfolioController::class, 'index']);
+Route::get('/project-image/{project}', [PortfolioController::class, 'image'])->whereNumber('project');
 Route::post('/contact',       [ContactController::class,  'store']);
 
 // ──────────────────────────────────────────

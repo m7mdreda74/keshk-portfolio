@@ -6,10 +6,6 @@
       <p>A curated showcase of scalable SaaS platforms, enterprise ERP systems, REST APIs, and full-stack web applications.</p>
     </div><!-- End Section Title -->
 
-    <figure class="smelt-photo smelt-section-photo smelt-projects-photo" data-aos="fade-up">
-      <img :src="'/assets/img/smelt-projects.svg'" alt="Mohamed Reda Keshk" loading="lazy">
-    </figure>
-
     <div class="container">
       <div class="isotope-layout">
         <!-- Portfolio Filters -->
@@ -31,10 +27,10 @@
         </div><!-- End Portfolio Filters -->
 
         <!-- Portfolio Items -->
-        <div class="row gy-5 isotope-container" data-aos="fade-up" data-aos-delay="200">
+        <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
           <div v-for="project in filteredProjects" 
                :key="project.id" 
-               class="col-lg-4 col-md-6 portfolio-item isotope-item">
+               class="col-lg-6 col-md-6 portfolio-item isotope-item">
             
             <div class="portfolio-card-inner">
               <!-- Image Wrapper with hover overlay for Title & Links -->
@@ -45,13 +41,12 @@
                   {{ capitalize(project.category) }}
                 </div>
 
-                <img :src="project.image || '/assets/img/portfolio/serv5.jpg'" class="img-fluid" :alt="project.title">
+                <img :src="imgSrc(project, 800)" :srcset="imgSrcset(project)" sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 646px" width="1280" height="800" loading="lazy" decoding="async" class="img-fluid" :alt="project.title">
                 
                 <!-- Overlay (Visible on Hover over Image) -->
                 <div class="portfolio-img-overlay">
-                  <h4 class="portfolio-project-title">{{ project.title }}</h4>
                   <div class="portfolio-action-links">
-                    <a :href="project.image || '/assets/img/portfolio/serv5.jpg'" 
+                    <a :href="imgSrc(project, 1600)" 
                        :title="project.title" 
                        data-gallery="portfolio-gallery" 
                        class="glightbox preview-link">
@@ -156,6 +151,16 @@ export default {
       });
     };
 
+    const imgSrc = (project, w) => {
+      const src = project.image || '/assets/img/portfolio/serv5.jpg';
+      return src.startsWith('/api/project-image/') ? `${src}${src.includes('?') ? '&' : '?'}w=${w}` : src;
+    };
+    const imgSrcset = (project) => {
+      const src = project.image || '';
+      return src.startsWith('/api/project-image/')
+        ? [480, 800, 1200].map(w => `${src}${src.includes('?') ? '&' : '?'}w=${w} ${w}w`).join(', ')
+        : undefined;
+    };
     const capitalize = (str) => {
       if (!str) return '';
       const lower = str.toLowerCase();
@@ -177,6 +182,8 @@ export default {
       capitalize,
       getCategoryCount,
       getCategoryIcon,
+      imgSrc,
+      imgSrcset,
     };
   },
 };
