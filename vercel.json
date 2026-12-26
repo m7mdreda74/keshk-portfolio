@@ -8,9 +8,16 @@
     },
     "api/sitemap.php": {
       "runtime": "vercel-php@0.7.2"
+    },
+    "api/og-image.php": {
+      "runtime": "vercel-php@0.7.2"
     }
   },
   "routes": [
+    {
+      "src": "/assets/img/og-image-v2.jpg",
+      "dest": "/api/og-image.php"
+    },
     {
       "src": "/assets/(.*)",
       "dest": "/assets/$1"
