@@ -50,8 +50,16 @@ class PortfolioController extends Controller
                 // Serve screenshots as resized files instead of inline base64
                 // (audit 2026-12-26: API was 1.35MB, mostly base64 images).
                 if ($project->image) {
-                    $project->image = '/api/project-image/' . $project->id
-                        . '?v=' . substr(md5((string) $project->updated_at . $project->image), 0, 8);
+                    // Direct static URL for the pre-optimized file (round-2
+                    // audit: /api/project-image added a 302 + session cookie
+                    // per image). Hash in the filename busts caches on admin
+                    // edits; new uploads without an optimized file keep the
+                    // API route as fallback.
+                    $hash = substr(md5((string) $project->updated_at . $project->image), 0, 8);
+                    $opt = 'assets/img/portfolio-opt/opt-' . $project->id . '-' . $hash . '.svg';
+                    $project->image = is_file(public_path($opt))
+                        ? '/' . $opt
+                        : '/api/project-image/' . $project->id . '?v=' . $hash;
                 }
                 return $project;
             }),
