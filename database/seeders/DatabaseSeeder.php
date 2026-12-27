@@ -93,7 +93,7 @@ class DatabaseSeeder extends Seeder
         ]);
 
         // 4. Stats
-        Stat::create(['label' => 'Projects Delivered',   'count' => 18]);
+        Stat::create(['label' => 'Projects Delivered',   'count' => 19]);
         Stat::create(['label' => 'SaaS & ERP Platforms', 'count' => 5]);
         Stat::create(['label' => 'GitHub Repositories',  'count' => 25]);
         Stat::create(['label' => 'Months of Experience', 'count' => 24]);
@@ -242,6 +242,15 @@ class DatabaseSeeder extends Seeder
             'image'        => 'assets/img/portfolio/matchin.svg',
             'details_link' => 'https://play.google.com/store/apps/details?id=com.app.MatchIn',
         ]);
+
+        Project::create([
+            'title'        => 'WorkWise',
+            'category'     => 'api',
+            'description'  => '(Aug 2026 – Oct 2026) Developed the Laravel REST API and MySQL backend for WorkWise, an employee-management mobile app published on Google Play, powering attendance tracking and history, leave requests, notifications, and location-based attendance for the mobile client. Google Play: https://play.google.com/store/apps/details?id=com.alimohamed.workwise',
+            'image'        => 'assets/img/portfolio/workwise.svg',
+            'details_link' => 'https://play.google.com/store/apps/details?id=com.alimohamed.workwise',
+        ]);
+
 
 
         // 6. Resume Items
