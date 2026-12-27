@@ -190,7 +190,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Glovy — Parkinson\'s Aid Platform',
             'category'     => 'api',
-            'description'  => 'A platform helping Parkinson\'s patients, integrating a mobile app, ML-based disease diagnosis models, and real-time Firebase sensor readings via a Laravel REST backend.',
+            'description'  => '(Aug 2023 – Jul 2024) A platform helping Parkinson\'s patients, integrating a mobile app, ML-based disease diagnosis models, and real-time Firebase sensor readings via a Laravel REST backend.',
             'image'        => 'assets/img/portfolio/glovy.jpg',
             'details_link' => 'https://github.com/m7mdreda74/Glovy-API',
         ]);
@@ -198,7 +198,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Blog Platform',
             'category'     => 'web',
-            'description'  => 'A Laravel MVC platform for publishing articles and comments. Includes user authentication, CRUD operations for posts, and interactive comment features.',
+            'description'  => '(Dec 2022 – May 2023) A Laravel MVC platform for publishing articles and comments. Includes user authentication, CRUD operations for posts, and interactive comment features.',
             'image'        => 'assets/img/portfolio/blog.png',
             'details_link' => 'https://github.com/m7mdreda74/Blog',
         ]);
@@ -206,7 +206,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Mobile-Shopee E-Commerce',
             'category'     => 'web',
-            'description'  => 'A PHP/HTML/CSS/JS e-commerce website for a mobile shop, including product catalog, cart management, and CRUD operations for products and categories.',
+            'description'  => '(May 2023 – Dec 2023) A PHP/HTML/CSS/JS e-commerce website for a mobile shop, including product catalog, cart management, and CRUD operations for products and categories.',
             'image'        => 'assets/img/portfolio/mobile-shopee.png',
             'details_link' => 'https://github.com/m7mdreda74/E-CommerceMobileShopee',
         ]);
