@@ -23,29 +23,49 @@ class PortfolioController extends Controller
             'skills'        => Skill::all(),
             'services'      => Service::all(),
             'stats'         => Stat::all(),
-            'projects'      => Project::all()->sortBy(function ($project) {
-                $order = [
-                'Education Platform',
-                'Discover Islam',
-                'Barka ERP & REST API',
-                'Barka Global ERP & REST API',
-                'Saleszawy CMS',
-                'Melton Cloud Multi-Tenant SaaS Platform',
-                'Melton Supermarket & Retail ERP',
-                'Aqar Online Real Estate Platform',
-                'Mashi Real Estate Platform',
-                'The Vision Network MLM & Affiliate Platform',
-                'Primo Studio Streaming Platform',
-                'Elmenus SaaS Platform',
-                'Elwazer Tours Platform',
-                'Serv5 Company Website',
-                'Grand Travel — Luxury Travel Platform',
-                'Glovy — Parkinson\'s Aid Platform',
-                'Blog Platform',
-                'Mobile-Shopee E-Commerce',
+            'projects'      => Project::all()->sort(function ($a, $b) {
+                // Order by end date in the description date prefix,
+                // e.g. "(Aug 2026 – Present)" / "(Oct 2026 – Dec 2026)":
+                // newest first, Present first. Ties keep the curated
+                // order below, then id, so ordering is stable.
+                $endKey = function ($project) {
+                    if (!preg_match('/^\([A-Z][a-z]{2} \d{4} – (Present|[A-Z][a-z]{2} \d{4})\)/', (string) $project->description, $m)) {
+                        return 0;
+                    }
+                    if ($m[1] === 'Present') {
+                        return PHP_INT_MAX;
+                    }
+                    $months = ['Jan'=>1,'Feb'=>2,'Mar'=>3,'Apr'=>4,'May'=>5,'Jun'=>6,'Jul'=>7,'Aug'=>8,'Sep'=>9,'Oct'=>10,'Nov'=>11,'Dec'=>12];
+                    [$mon, $year] = explode(' ', $m[1]);
+                    return ((int) $year) * 12 + ($months[$mon] ?? 0);
+                };
+                $tieOrder = [
+                    'Education Platform',
+                    'Discover Islam',
+                    'Barka ERP & REST API',
+                    'Barka Global ERP & REST API',
+                    'Saleszawy CMS',
+                    'MatchIn',
+                    'Melton Cloud Multi-Tenant SaaS Platform',
+                    'Melton Supermarket & Retail ERP',
+                    'WorkWise',
+                    'Aqar Online Real Estate Platform',
+                    'Mashi Real Estate Platform',
+                    'Primo Studio Streaming Platform',
+                    'Serv5 Company Website',
+                    'The Vision Network MLM & Affiliate Platform',
+                    'Elmenus SaaS Platform',
+                    'Elwazer Tours Platform',
+                    'Grand Travel — Luxury Travel Platform',
+                    'Glovy — Parkinson\'s Aid Platform',
+                    'Mobile-Shopee E-Commerce',
+                    'Blog Platform',
                 ];
-                $index = array_search($project->title, $order, true);
-                return $index === false ? count($order) + $project->id : $index;
+                $tie = function ($project) use ($tieOrder) {
+                    $index = array_search($project->title, $tieOrder, true);
+                    return $index === false ? count($tieOrder) : $index;
+                };
+                return [$endKey($b), $tie($a), $a->id] <=> [$endKey($a), $tie($b), $b->id];
             })->values()->map(function ($project) {
                 // Serve screenshots as resized files instead of inline base64
                 // (audit 2026-12-26: API was 1.35MB, mostly base64 images).

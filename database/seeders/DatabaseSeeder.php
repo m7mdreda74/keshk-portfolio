@@ -118,7 +118,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'The Vision Network MLM & Affiliate Platform',
             'category'     => 'web',
-            'description'  => 'Architected and developed a multi-tier network marketing (MLM) and affiliate commissions platform featuring binary/level tree genealogy, plan subscriptions, and automated BV/points rewards distribution. Engineered dynamic commission engines with automated placement algorithms, double-entry wallet ledgers, fraud-resilient point transfers, multi-gateway deposits (Stripe, PayPal, Crypto), automated withdrawals, localized Arabic/English responsive portals, and idempotent transaction locking.',
+            'description'  => '(Aug 2026 – Sep 2026) Architected and developed a multi-tier network marketing (MLM) and affiliate commissions platform featuring binary/level tree genealogy, plan subscriptions, and automated BV/points rewards distribution. Engineered dynamic commission engines with automated placement algorithms, double-entry wallet ledgers, fraud-resilient point transfers, multi-gateway deposits (Stripe, PayPal, Crypto), automated withdrawals, localized Arabic/English responsive portals, and idempotent transaction locking.',
             'image'        => 'assets/img/portfolio/blog.png',
             'details_link' => 'https://thevision-network.com',
         ]);
@@ -150,7 +150,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Elmenus SaaS Platform',
             'category'     => 'saas',
-            'description'  => 'Built a restaurant management SaaS using database-per-tenant architecture with automated provisioning, migrations, and subdomain setup. Implemented hierarchical RBAC and order, menu, reservation, inventory, and low-stock modules.',
+            'description'  => '(Apr 2026 – Jul 2026) Built a restaurant management SaaS using database-per-tenant architecture with automated provisioning, migrations, and subdomain setup. Implemented hierarchical RBAC and order, menu, reservation, inventory, and low-stock modules.',
             'image'        => 'assets/img/portfolio/restaurant.png',
             'details_link' => 'https://elmenus.net/',
         ]);
@@ -166,7 +166,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Elwazer Tours Platform',
             'category'     => 'web',
-            'description'  => 'Built a tourism and property management SPA with role-based dashboards and automated booking workflows. Added WhatsApp reminders, OTP verification, caching, 25+ automated tests, and GitHub Actions checks.',
+            'description'  => '(Jun 2026 – Jul 2026) Built a tourism and property management SPA with role-based dashboards and automated booking workflows. Added WhatsApp reminders, OTP verification, caching, 25+ automated tests, and GitHub Actions checks.',
             'image'        => 'assets/img/portfolio/elwazer.png',
             'details_link' => 'https://elwazer.com/',
         ]);
@@ -182,7 +182,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Grand Travel — Luxury Travel Platform',
             'category'     => 'web',
-            'description'  => 'Luxury travel platform featuring an admin dashboard for managing tour packages, destinations, and bookings across 10+ countries. Implemented MySQL relational structure supporting multi-currency (USD, EUR, JPY) and backend logic for specialized tours.',
+            'description'  => '(Jun 2024 – Sep 2024) Luxury travel platform featuring an admin dashboard for managing tour packages, destinations, and bookings across 10+ countries. Implemented MySQL relational structure supporting multi-currency (USD, EUR, JPY) and backend logic for specialized tours.',
             'image'        => 'assets/img/portfolio/grand-travel.png',
             'details_link' => 'https://grandtravel1.com/',
         ]);
