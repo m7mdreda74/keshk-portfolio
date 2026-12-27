@@ -142,7 +142,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Primo Studio Streaming Platform',
             'category'     => 'api',
-            'description'  => 'Built Laravel/Vue admin and reseller dashboards for managing movies, series, live matches, and other video content. Developed mobile APIs for browsing, search, filtering, playback, secure CRUD, and media metadata.',
+            'description'  => '(May 2026 – Oct 2026) Built Laravel/Vue admin and reseller dashboards for managing movies, series, live matches, and other video content. Developed mobile APIs for browsing, search, filtering, playback, secure CRUD, and media metadata.',
             'image'        => 'assets/img/portfolio/glovy.jpg',
             'details_link' => 'https://iptvdemo.needbots.com/',
         ]);
@@ -174,7 +174,7 @@ class DatabaseSeeder extends Seeder
         Project::create([
             'title'        => 'Serv5 Company Website',
             'category'     => 'web',
-            'description'  => '(Mar 2026 – Present) Designed & developed scalable RESTful APIs (v1) with Laravel Sanctum authentication. Built a feature-rich admin panel via Filament PHP with a custom Page Builder for dynamic page creation, and engineered a dynamic services and pricing plan engine.',
+            'description'  => '(Mar 2026 – Oct 2026) Designed & developed scalable RESTful APIs (v1) with Laravel Sanctum authentication. Built a feature-rich admin panel via Filament PHP with a custom Page Builder for dynamic page creation, and engineered a dynamic services and pricing plan engine.',
             'image'        => 'assets/img/portfolio/serv5.png',
             'details_link' => 'https://serv5.com.eg/',
         ]);
