@@ -93,7 +93,7 @@ class DatabaseSeeder extends Seeder
         ]);
 
         // 4. Stats
-        Stat::create(['label' => 'Projects Delivered',   'count' => 17]);
+        Stat::create(['label' => 'Projects Delivered',   'count' => 18]);
         Stat::create(['label' => 'SaaS & ERP Platforms', 'count' => 5]);
         Stat::create(['label' => 'GitHub Repositories',  'count' => 25]);
         Stat::create(['label' => 'Months of Experience', 'count' => 24]);
@@ -234,6 +234,15 @@ class DatabaseSeeder extends Seeder
             'image'        => 'assets/img/portfolio/saleszawy.svg',
             'details_link' => 'https://saleszawy.com/',
         ]);
+
+        Project::create([
+            'title'        => 'MatchIn',
+            'category'     => 'api',
+            'description'  => '(Sep 2026 – Nov 2026) Developed the Laravel REST API and MySQL backend for MatchIn, a professional-networking and skill-development mobile app published on Google Play, powering job discovery and application tracking for the mobile client. Google Play: https://play.google.com/store/apps/details?id=com.app.MatchIn',
+            'image'        => 'assets/img/portfolio/matchin.svg',
+            'details_link' => 'https://play.google.com/store/apps/details?id=com.app.MatchIn',
+        ]);
+
 
         // 6. Resume Items
         // --- Education ---
