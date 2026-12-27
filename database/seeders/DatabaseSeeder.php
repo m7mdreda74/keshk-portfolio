@@ -120,7 +120,7 @@ class DatabaseSeeder extends Seeder
             'category'     => 'web',
             'description'  => 'Architected and developed a multi-tier network marketing (MLM) and affiliate commissions platform featuring binary/level tree genealogy, plan subscriptions, and automated BV/points rewards distribution. Engineered dynamic commission engines with automated placement algorithms, double-entry wallet ledgers, fraud-resilient point transfers, multi-gateway deposits (Stripe, PayPal, Crypto), automated withdrawals, localized Arabic/English responsive portals, and idempotent transaction locking.',
             'image'        => 'assets/img/portfolio/blog.png',
-            'details_link' => '#',
+            'details_link' => 'https://thevision-network.com',
         ]);
 
         Project::create([
@@ -128,7 +128,7 @@ class DatabaseSeeder extends Seeder
             'category'     => 'web',
             'description'  => '(May 2026 – Oct 2026) Built a bilingual property marketplace and role-based dashboards for buyers, owners, brokers, companies, and admins. Integrated Sanctum, Paymob, maps, signed media, inquiries, messaging, notifications, and responsive RTL interfaces.',
             'image'        => 'assets/img/portfolio/grand-travel.png',
-            'details_link' => '#',
+            'details_link' => 'https://aqaratonline.net',
         ]);
 
         Project::create([
@@ -136,7 +136,7 @@ class DatabaseSeeder extends Seeder
             'category'     => 'erp',
             'description'  => '(Jun 2026 – Dec 2026) Delivered sales, purchasing, inventory, treasury, expenses, settlements, cheque tracking, and financial reporting modules. Secured APIs with token authentication, granular RBAC, idempotency, audit logs, notifications, and QR invoices.',
             'image'        => 'assets/img/portfolio/servello.png',
-            'details_link' => '#',
+            'details_link' => 'https://barkaglobal.com',
         ]);
 
         Project::create([
@@ -144,7 +144,7 @@ class DatabaseSeeder extends Seeder
             'category'     => 'api',
             'description'  => 'Built Laravel/Vue admin and reseller dashboards for managing movies, series, live matches, and other video content. Developed mobile APIs for browsing, search, filtering, playback, secure CRUD, and media metadata.',
             'image'        => 'assets/img/portfolio/glovy.jpg',
-            'details_link' => '#',
+            'details_link' => 'https://iptvdemo.needbots.com/',
         ]);
 
         Project::create([
@@ -152,7 +152,7 @@ class DatabaseSeeder extends Seeder
             'category'     => 'saas',
             'description'  => 'Built a restaurant management SaaS using database-per-tenant architecture with automated provisioning, migrations, and subdomain setup. Implemented hierarchical RBAC and order, menu, reservation, inventory, and low-stock modules.',
             'image'        => 'assets/img/portfolio/restaurant.png',
-            'details_link' => '#',
+            'details_link' => 'https://elmenus.net/',
         ]);
 
         Project::create([
@@ -160,7 +160,7 @@ class DatabaseSeeder extends Seeder
             'category'     => 'api',
             'description'  => '(May 2026 – Oct 2026) Delivered web and Android property experiences with listings, search, bookings, favorites, and Arabic/English support. Built shared APIs with Sanctum, OTP, RBAC, FCM, maintenance requests, uploads, ratings, and caching.',
             'image'        => 'assets/img/portfolio/grand-travel.png',
-            'details_link' => '#',
+            'details_link' => 'https://mashimarketing.com/',
         ]);
 
         Project::create([
@@ -168,7 +168,7 @@ class DatabaseSeeder extends Seeder
             'category'     => 'web',
             'description'  => 'Built a tourism and property management SPA with role-based dashboards and automated booking workflows. Added WhatsApp reminders, OTP verification, caching, 25+ automated tests, and GitHub Actions checks.',
             'image'        => 'assets/img/portfolio/elwazer.png',
-            'details_link' => '#',
+            'details_link' => 'https://elwazer.com/',
         ]);
 
         Project::create([
@@ -216,7 +216,7 @@ class DatabaseSeeder extends Seeder
             'category'     => 'web',
             'description'  => '(Aug 2026 – Present) Building a full education platform with Laravel 12, Inertia.js and Vue 3: admin, teacher, student and parent panels with RBAC, teaching groups, academic plans, gradebook, assignments, assessments and announcements. Implemented live classes with Jitsi/JaaS and strict session entry windows, payments with receipt review, and scheduled reminders via GitHub Actions cron. Hardened security and performance with encrypted payment-gateway secrets, private file storage with signed downloads, Redis cache/sessions, SEO and responsive design across all screens.',
             'image'        => 'assets/img/portfolio/blog.png',
-            'details_link' => '#',
+            'details_link' => 'https://almagd-gate.vercel.app',
         ]);
 
         Project::create([
